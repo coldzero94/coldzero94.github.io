@@ -53,6 +53,7 @@
     font-size: 17px;
     line-height: 1.65;
     letter-spacing: -0.005em;
+    word-break: keep-all;
   }
   ul, ol { list-style: none; }
   a {
@@ -686,7 +687,7 @@
     <div class="eyebrow">Portfolio · 2026</div>
     <h1>AI 에이전트가<br/><em>실제로 일하는 곳</em>을<br/>짓고 있습니다.</h1>
     <p class="lede">
-      에이전트를 만드는 <em>빌더</em>, 안전한 도구 연결을 담당하는 <em>MCP 서버</em>, 품질을 재는 <em>평가 인프라</em>, 팀이 매일 쓰는 <em>개발자 도구</em>까지. Tmap 모빌리티 차량 인포테인먼트와 NIA 범정부 AI 플랫폼, 두 production 빌더에서 이 층을 함께 다루고 있습니다.
+      에이전트를 만드는 <em>빌더</em>, 안전한 도구 연결을 담당하는 <em>MCP 서버</em>, 품질을 재는 <em>평가 인프라</em>, 팀이 매일 쓰는 <em>개발자 도구</em>까지 — Tmap 차량 인포테인먼트와 NIA 범정부 AI 플랫폼, 두 production 환경에서 이 전부를 직접 만들고 있습니다.
     </p>
     <div class="meta">
       <span>이찬영 · Coby</span>
@@ -710,7 +711,7 @@
       <span class="row">Polestar<span class="month">2026.06</span></span>
       <span class="row">Volvo<span class="month">2026.08</span></span>
     </h2>
-    <p class="footnote">Tmap 앱과 함께 본인이 설계한 main orchestrator가 두 차량의 인포테인먼트 시스템에 탑재됩니다. 정부망 airgap과 양산 차량이라는 두 극단 환경에 모두 배포해봤습니다.</p>
+    <p class="footnote">직접 설계한 main orchestrator가 Tmap 앱과 함께 두 차량의 인포테인먼트에 탑재됩니다. 범정부 폐쇄망과 양산 차량 — 가장 보수적인 환경과 가장 대중적인 환경, 양쪽 모두에 배포해 왔습니다.</p>
   </div>
 </section>
 
@@ -747,7 +748,7 @@
     </div>
     <div class="about-body">
       <p>
-        MLOps 플랫폼 회사 <strong>VESSL AI</strong>에서 Forward Deployed Engineer로 일하고 있습니다. 고객 요구사항 분석 → PoC 설계·수행 → 도입·운영까지 사이클을 담당합니다. NIA 범정부 플랫폼(2025.04~)과 Tmap Agent Builder(2025.11~), 두 production AI Agent 빌더 사업을 맡고 있습니다.
+        MLOps 플랫폼 회사 <strong>VESSL AI</strong>에서 Forward Deployed Engineer로 일하고 있습니다. 고객 요구사항 분석 → PoC 설계·수행 → 도입·운영까지 사이클을 담당합니다. 지금은 NIA 범정부 플랫폼(2025.04~)과 Tmap Agent Builder(2025.11~)를 나란히 맡고 있습니다.
       </p>
       <p>
         빌더를 <em>쓰는</em> 사람이 아니라 <strong>빌더 자체를 만들고, 그 위에서 agent · MCP 서버 · 평가 인프라 · 개발자 도구까지 함께 다루는</strong> 엔지니어입니다. Python · Go · TypeScript를 production에서 운영합니다.
@@ -891,14 +892,14 @@
 
       <div class="p-body">
         <h4>Role</h4>
-        <p>빌더 풀스택(FastAPI · agentcore · Next.js 15)과 그 위 <b>11개 도메인 agent 19종</b>을 함께 설계·운영합니다. 7개월간 agentcore runtime · MLflow · MCP · frontend · backend · dev-tunnel · release export · 개발자 도구 8개 영역을 횡단.</p>
+        <p>빌더 풀스택(FastAPI · agentcore · Next.js 15)과 그 위 <b>11개 도메인 agent 19종</b>을 함께 설계·운영합니다. 7개월간 agentcore runtime · MLflow · MCP · frontend · backend · dev-tunnel · release export · 개발자 도구 8개 영역에 걸쳐 작업했습니다.</p>
 
         <h4>Highlights</h4>
         <ul>
           <li><b>agentcore 패키지 분리</b> — 백엔드에 묶여있던 runtime을 라이브러리 + standalone CLI 두 모드로 분리. YAML 기반 agent 로드 시스템을 설계·구현하면서 runtime 부팅 <b>18.4s → 1.8s</b> · agent 로드 <b>17.2s → 58ms</b> · sub-agent 재파싱 <b>738ms → 57ms</b> 개선 — cProfile로 부팅 시간의 <b>96.5%가 PyYAML pure-Python parser</b>(<span class="code">yaml.safe_load</span>)임을 특정 → C parser 활성화 + lazy load + build-time precompile 캐시로 해결</li>
           <li><b>tmap-mcp 풀스택 구축</b> — Tmap 내부 시스템(POI · 날씨 · 라디오 등)을 AI 에이전트가 안전하게 호출할 인터페이스로 노출. MCP protocol · 14 tools · pg pool · dual logger를 처음부터 설계</li>
           <li><b>평가 시스템 3단계로 개선</b> — Smoke Test → TC Runner + LLM Judge (8 provider) → MLflow + 16 Grader (Databricks). 14 도메인 데이터셋 · 누적 70K+ trace</li>
-          <li><b>개발자 라이프사이클 자동화</b> — Claude Skills 5종 CLI 플러그인 (셋업 · 테스트 · 평가 · 이슈 · 프로파일링) + Netskope NPA 자동 reauth (~30초 무인터랙션)</li>
+          <li><b>에이전트 개발 라이프사이클 자동화</b> — Claude Skills 5종 CLI 플러그인 (셋업 · 테스트 · 평가 · 이슈 · 프로파일링) + Netskope NPA 자동 reauth (~30초 무인터랙션)</li>
         </ul>
 
         <div class="stack">
@@ -971,7 +972,7 @@
 
       <div class="p-body">
         <h4>Situation</h4>
-        <p>Tmap agent가 MLflow로 trace를 남기는데, STG 트래픽이 늘면서 MLflow 관련 문제를 연이어 겪음. <b>(1)</b> MLflow UI에서 trace 상세 페이지가 무한 폴링으로 브라우저 CPU 100% — 2,000+ network request. <b>(2)</b> agentcore runtime에서 async export 큐가 오버플로우로 trace가 조용히 사라짐.</p>
+        <p>Tmap agent가 MLflow로 trace를 남기는데, STG 트래픽이 늘면서 MLflow 관련 문제를 연이어 겪음. <b>(1)</b> MLflow UI에서 trace 상세 페이지가 무한 폴링으로 브라우저 CPU 100% — 2,000+ network request. <b>(2)</b> agentcore runtime에서 async export 큐 오버플로우로 trace가 조용히 유실됨.</p>
 
         <h4>Diagnosis</h4>
         <p>UI 무한 폴링은 3–4시간 디버깅 끝에 root cause를 특정 — <b>메타데이터의 num_spans와 실제 span 개수가 불일치할 때 폴링이 영구 지속</b>되는 로직 버그. 메타 33 spans인데 DB에 32개만 존재하면 무한 반복. 별개로 사내 큐 오버플로우는 runtime 초기화 시점의 환경변수 가드 (<span class="code">MAX_QUEUE_SIZE 1000 → 10000</span>)로 즉시 패치.</p>
@@ -994,7 +995,7 @@
 
         <div class="callout">
           <div class="k">Related sub-incidents</div>
-          <p>같은 시기에 STG CPU 100% leak (<span class="code">_execute_stream</span>의 <span class="code">RunResultStreaming.cancel()</span> 누락 + MCP pool orphan CancelScope) · output_schema optional field가 LLM 무한 토큰 spin 유발하는 catastrophic timeout도 진단·패치.</p>
+          <p>같은 시기에 STG CPU 100% leak (<span class="code">_execute_stream</span>의 <span class="code">RunResultStreaming.cancel()</span> 누락 + MCP pool orphan CancelScope) · output_schema optional field가 LLM 무한 토큰 생성을 유발하는 catastrophic timeout도 진단·패치.</p>
         </div>
       </div>
     </article>
@@ -1173,7 +1174,7 @@
 
         <div class="callout">
           <div class="k">Outcome</div>
-          <p>설계자 4명 실제 테스트에서 <b>"업무에 충분히 활용 가능"</b> 평가 · 기존 자료 검색 반나절 → 실시간. PoC 종료.</p>
+          <p>설계자 4명 실제 테스트에서 <b>"업무에 충분히 활용 가능"</b> 평가 · 기존 자료 검색 반나절 → 실시간. PoC 완료.</p>
         </div>
 
         <div class="stack">

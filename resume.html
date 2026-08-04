@@ -36,6 +36,7 @@
     font-size: 15.5px;
     line-height: 1.65;
     letter-spacing: -0.005em;
+    word-break: keep-all;
   }
   ul { list-style: none; }
   a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.15s; }
@@ -353,7 +354,7 @@
       <span class="yrs">Seoul, Korea</span>
     </div>
     <div class="role">AI Agent Platform Engineer · Forward Deployed Engineer</div>
-    <p class="summary">양산 차량(Tmap)과 범정부 airgap(NIA) 두 AI Agent 빌더를 맡고 있는 4년차 엔지니어. 빌더부터 그 위 agent · MCP 서버 · 평가 인프라 · 개발자 도구까지 함께 다루고 있습니다.</p>
+    <p class="summary">양산 차량(Tmap)과 범정부 폐쇄망(NIA), 서로 다른 두 환경에서 AI Agent 빌더를 만들고 있는 4년차 엔지니어입니다. 빌더 자체부터 그 위의 agent · MCP 서버 · 평가 인프라 · 개발자 도구까지 함께 다룹니다.</p>
     <div class="contact">
       <div class="item"><span class="k">Email</span><span class="v">cyl0504@gmail.com</span></div>
       <div class="item"><span class="k">GitHub</span><a class="v" href="https://github.com/coldzero94">coldzero94</a></div>
@@ -370,18 +371,18 @@
         <h3>베슬에이아이 (VESSL AI) <span class="role">· Forward Deployed Engineer</span></h3>
         <span class="dates">2025.04 – 재직</span>
       </header>
-      <p class="desc">MLOps 플랫폼 회사. 고객 요구사항 분석 → PoC 설계·수행 → 도입·운영까지 FDE 사이클 담당. NIA 범정부 플랫폼(25.04~)과 Tmap Agent Builder(25.11~) 두 AI Agent 빌더 사업 병행.</p>
+      <p class="desc">MLOps 플랫폼 회사. 고객 요구사항 분석 → PoC 설계·수행 → 도입·운영까지 FDE 사이클 담당. NIA 범정부 플랫폼(25.04~)과 Tmap Agent Builder(25.11~)를 병행.</p>
 
       <div class="project">
         <h4>Tmap Agent Builder (Brain) <span class="when">2025.11 –</span></h4>
-        <p class="tagline">차량 인포테인먼트 AI Agent 빌더 · 2026.06 폴스타, 08 볼보 양산 차량 탑재</p>
+        <p class="tagline">차량 인포테인먼트 AI Agent 빌더 · 폴스타(26.06) · 볼보(26.08) 양산 차량 탑재</p>
         <ul>
-          <li>빌더 풀스택(FastAPI · agentcore · Next.js 15)과 11개 도메인 agent 19종 설계·운영 — 본인 담당 agent의 <b>누적 release 7,081회 · execution 17만 회</b>, 7개월간 Linear 110 issue closure</li>
-          <li>백엔드에 묶여있던 runtime을 <span class="mono">agentcore</span> 패키지로 분리, YAML 기반 agent 로드 시스템 설계·구현 — runtime 부팅 <b>18.4s → 1.8s</b> · agent 로드 <b>17.2s → 58ms</b> (cProfile로 부팅 시간 96.5%가 PyYAML pure-Python parser임을 특정 → C parser + lazy load + precompile 캐시로 해결)</li>
-          <li><span class="mono">tmap-mcp</span> 풀스택 구축 — Tmap 내부 시스템을 AI 에이전트가 안전하게 호출할 인터페이스로 노출 (MCP protocol · 14 tools · pg pool · dual logger, Node.js · Express · MCP SDK v1.19.0) + 현대 엔진 / Tmap POC MCP</li>
+          <li>빌더 풀스택(FastAPI · agentcore · Next.js 15)과 11개 도메인 agent 19종 설계·운영 — 본인 담당 agent의 <b>누적 release 7,081회 · execution 17만 회</b>, 7개월간 Linear 이슈 110건 해결</li>
+          <li>백엔드에 묶여있던 runtime을 <span class="mono">agentcore</span> 패키지로 분리, YAML 기반 agent 로드 시스템 설계·구현 — runtime 부팅 <b>18.4s → 1.8s</b> · agent 로드 <b>17.2s → 58ms</b> (cProfile로 부팅 시간의 96.5%가 PyYAML pure-Python parser임을 특정 → C parser + lazy load + precompile 캐시로 해결)</li>
+          <li><span class="mono">tmap-mcp</span> 풀스택 구축 — Tmap 내부 시스템을 AI 에이전트가 안전하게 호출할 인터페이스로 노출 (MCP protocol · 14 tools · pg pool · dual logger, Node.js · Express · MCP SDK v1.19.0). 현대 엔진 MCP · Tmap PoC MCP도 제작</li>
           <li><b>평가 시스템 3단계로 개선</b> — Smoke → TC Runner + LLM Judge (8 provider) → MLflow + 16 Grader (Databricks), 누적 70K+ trace</li>
           <li><b>에이전트 개발 라이프사이클 자동화</b> — Claude Skills 5종 CLI (셋업 · 테스트 · 평가 · 이슈 · 프로파일링) + Netskope NPA 자동 reauth (sshuttle + 1Password TOTP, ~30초)</li>
-          <li><b>STG production incident 대응 + MLflow upstream 기여</b> — MLflow async export 큐 오버플로우로 trace가 조용히 사라지는 사건을 진단, runtime 초기화 시점의 환경변수 가드로 패치. Tmap 디버깅 중 발견한 MLflow trace 폴링 무한루프도 root cause 특정 후 upstream에 보고·수정 (<a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a>). STG CPU 100% leak · output_schema LLM 무한 토큰 spin도 진단·패치</li>
+          <li><b>STG production incident 대응 + MLflow upstream 기여</b> — MLflow async export 큐 오버플로우로 trace가 조용히 사라지는 사건을 진단, runtime 초기화 시점의 환경변수 가드로 패치. Tmap 디버깅 중 발견한 MLflow trace 폴링 무한루프도 root cause 특정 후 upstream에 보고·수정 (<a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a>). STG CPU 100% leak · output_schema로 인한 LLM 무한 토큰 생성도 진단·패치</li>
         </ul>
       </div>
 
@@ -390,15 +391,15 @@
         <p class="tagline">행정안전부 주관 초거대 AI 플랫폼 · 네이버 클라우드 컨소시엄 · 정부망 airgap (Zarf + k3s + Milvus)</p>
         <ul>
           <li>Floyd AI (Python/FastAPI) → Clova Go 포팅 — <b>148 endpoint parity · 196 E2E 통과</b>, 2026.01 cut-over</li>
-          <li>on-prem airgap 빌드 <b>40분 → 20분 (50%↓)</b> + AI Gateway 신규 구축 → Go 채택 + Ent ORM + TypeSpec-first 스키마 설계</li>
+          <li>폐쇄망 빌드 <b>40분 → 20분 (50%↓)</b> — Go 단일 바이너리 + Ent ORM + TypeSpec-first 스키마 설계 (AI Gateway와 스택 통일)</li>
           <li>AI Gateway (Pipeway) Go 프록시 개발 — <b>3,000 RPS · P95 오버헤드 평균 2ms · 성공률 99%+</b>. 다중 LLM provider 단일 OpenAI 호환 인터페이스 + 테넌트 API Key · Rate Limit · 토큰 과금 + SSE 스트리밍 + Zarf 폐쇄망 패키지</li>
-          <li>OOP <b>4계층(Controller→Service→Repository→Domain) + Interface + Singleton 패턴</b> + <span class="mono">derror</span> 구조화 에러 + Casdoor SAML SSO 운영</li>
+          <li>OOP <b>4계층(Controller→Service→Repository→Domain) · Interface · Singleton 패턴</b>, <span class="mono">derror</span> 구조화 에러 처리, Casdoor SAML SSO 운영</li>
         </ul>
       </div>
 
       <div class="project">
         <h4>서연이화 RAG 챗봇 PoC <span class="when">2025.09 – 2025.11 · 8주 단독</span></h4>
-        <p class="tagline">자동차 부품 설계 문서 검색 · 고객사 요구사항 분석 → PoC 설계·수행 → 결과 리포트 · PoC 종료</p>
+        <p class="tagline">자동차 부품 설계 문서 검색 · 요구사항 분석 → PoC 설계·수행 → 결과 리포트까지 단독 진행 (PoC 완료)</p>
         <ul>
           <li>검색 정확도 <b>71.8%</b> (목표 70%+), 1,000+ 테스트셋 LLM 자동 평가 시스템 구축</li>
           <li>Hybrid RAG (Dense + Sparse) + RRF + BGE Reranker + 도메인별 멀티 인덱스 (Qwen3-32B-AWQ · vLLM · Pinecone Serverless · A100)</li>
@@ -414,7 +415,7 @@
       <p class="desc">평균 완강률 45% · MAU 70만 강의 플랫폼.</p>
       <div class="project simple">
         <ul>
-          <li>WhisperAI 1,000시간+ 강의 자동 텍스트화 (정확도 <b>95%</b>) + MongoDB Vector RAG → AI 응답 정확도 85%, 수동 작업 <b>90%↓</b> (LangChain · OpenAI API · AGI 페르소나 시스템)</li>
+          <li>WhisperAI로 1,000시간+ 강의 자동 텍스트화 (정확도 <b>95%</b>), MongoDB Vector RAG로 AI 응답 정확도 85% · 수동 작업 <b>90%↓</b> (LangChain · OpenAI API · AGI 페르소나 시스템)</li>
           <li>DB 성능 최적화 — MySQL 1.5s→0.5s (<b>67%↓</b>), MongoDB 3.1s→1.2s (<b>61%↓</b>), 권한 검증 API 2.0s→0.6s (<b>70%↓</b>)</li>
           <li>푸시 시스템 (AWS SQS, 초당 100건+, 성공률 <b>99.5%</b>) + Agora.io 실시간 스트리밍 + 권한 분리 + Docker · GitHub Actions IDC 무중단 배포</li>
         </ul>
@@ -431,7 +432,7 @@
         <ul>
           <li>정기 구독 결제 시스템 설계·구현 (Go/Echo · Lambda · EventBridge · 토스페이먼츠) — 성공률 <b>99.5%</b>, 초당 100건+, 구독 전환율 <b>35%</b>, 월 매출 <b>25%↑</b></li>
           <li>GCP → AWS 마이그레이션 (5개 핵심 서비스: App Engine · Push · Cloud SQL · Storage · LB), Blue-Green 무중단 <b>다운타임 0</b></li>
-          <li>연말 분당 <b>10만 트래픽</b> 대응 (Cloud Run + API 분산) + Python 2.7→3.9 + Django→FastAPI 레거시 리팩토링 + 랜섬웨어 복구</li>
+          <li>연말 분당 <b>10만 트래픽</b> 대응(Cloud Run · API 분산), Python 2.7→3.9 · Django→FastAPI 레거시 리팩토링, 랜섬웨어 복구</li>
         </ul>
       </div>
     </article>
