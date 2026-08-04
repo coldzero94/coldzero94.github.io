@@ -378,7 +378,7 @@
         <ul>
           <li>빌더 풀스택(FastAPI · agentcore · Next.js 15)과 11개 도메인 agent 19종 설계·운영 — 본인 담당 agent의 <b>누적 release 7,081회 · execution 17만 회</b>, 7개월간 Linear 110 issue closure</li>
           <li>백엔드에 묶여있던 runtime을 <span class="mono">agentcore</span> 패키지로 분리, YAML 기반 agent 로드 시스템 설계·구현 — runtime 부팅 <b>18.4s → 1.8s</b> · agent 로드 <b>17.2s → 58ms</b> (cProfile로 부팅 시간 96.5%가 PyYAML pure-Python parser임을 특정 → C parser + lazy load + precompile 캐시로 해결)</li>
-          <li><span class="mono">tmap-mcp</span> 풀스택 구축 — Tmap 내부 시스템을 AI 에이전트가 안전하게 호출할 인터페이스로 노출 (MCP protocol · 14 tools · pg pool · dual logger, Node.js · Express · <b>MCP SDK v1.19.0</b>) + 현대 엔진 / Tmap POC MCP</li>
+          <li><span class="mono">tmap-mcp</span> 풀스택 구축 — Tmap 내부 시스템을 AI 에이전트가 안전하게 호출할 인터페이스로 노출 (MCP protocol · 14 tools · pg pool · dual logger, Node.js · Express · MCP SDK v1.19.0) + 현대 엔진 / Tmap POC MCP</li>
           <li>평가 시스템 3단계로 개선 — Smoke → TC Runner + LLM Judge (8 provider) → MLflow + 16 Grader (Databricks), 누적 70K+ trace</li>
           <li>에이전트 개발 라이프사이클 자동화 — Claude Skills 5종 CLI (셋업 · 테스트 · 평가 · 이슈 · 프로파일링) + Netskope NPA 자동 reauth (sshuttle + 1Password TOTP, ~30초)</li>
           <li><b>STG production incident 대응 + MLflow upstream 기여</b> — MLflow async export 큐 오버플로우로 trace가 조용히 사라지는 사건을 진단, runtime 초기화 시점의 환경변수 가드로 패치. Tmap 디버깅 중 발견한 MLflow trace 폴링 무한루프도 root cause 특정 후 upstream에 보고·수정 (<a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a>). STG CPU 100% leak · output_schema LLM 무한 토큰 spin도 진단·패치</li>
@@ -458,12 +458,12 @@
     <div class="skills-grid">
       <div>
         <div class="skills-row"><span class="k">Lang</span><span class="v"><b>Python</b> · <b>Go</b> · <b>TypeScript</b> / Node.js 18+</span></div>
-        <div class="skills-row"><span class="k">AI/LLM</span><span class="v">openai-agents · LangChain · <b>MCP SDK v1.19.0</b> · Composio · MLflow · Databricks · vLLM</span></div>
-        <div class="skills-row"><span class="k">Backend</span><span class="v">FastAPI · Gin · Express · <b>Ent ORM</b> · SQLAlchemy · Pydantic · <b>TypeSpec</b></span></div>
+        <div class="skills-row"><span class="k">AI/LLM</span><span class="v">openai-agents · LangChain · MCP SDK v1.19.0 · Composio · MLflow · Databricks · vLLM</span></div>
+        <div class="skills-row"><span class="k">Backend</span><span class="v">FastAPI · Gin · Express · Ent ORM · SQLAlchemy · Pydantic · TypeSpec</span></div>
         <div class="skills-row"><span class="k">Frontend</span><span class="v">Next.js 15 · React 19</span></div>
       </div>
       <div>
-        <div class="skills-row"><span class="k">Infra</span><span class="v">Kubernetes (EKS · k3s) · Helm · <b>Zarf airgap</b> · AWS · GCP · Casdoor SAML</span></div>
+        <div class="skills-row"><span class="k">Infra</span><span class="v">Kubernetes (EKS · k3s) · Helm · Zarf airgap · AWS · GCP · Casdoor SAML</span></div>
         <div class="skills-row"><span class="k">Obs.</span><span class="v">MLflow tracing · JSON 로깅 · Sentry · Datadog</span></div>
         <div class="skills-row"><span class="k">CI/CD</span><span class="v">GitHub Actions · SAM · Moonrepo</span></div>
         <div class="skills-row"><span class="k">Tools</span><span class="v">pytest · k6 · locust · py-spy · memray · sshuttle</span></div>
