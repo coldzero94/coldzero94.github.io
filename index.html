@@ -1,0 +1,1322 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>이찬영 — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+<style>
+  :root {
+    --ink:      #14181f;
+    --ink-2:    #1e232c;
+    --ink-soft: #3c4453;
+    --muted:    #6b7280;
+    --muted-2:  #9ca3af;
+    --line:     #e6e2da;
+    --line-2:   #efeae0;
+    --bg:       #faf7f2;
+    --bg-2:     #f2ede2;
+    --bg-3:     #ebe4d5;
+    --card:     #ffffff;
+    --dark:     #14181f;
+
+    --accent:   #b3411a;
+    --accent-2: #7a2c11;
+    --accent-soft: #f5e6dc;
+
+    --c-tmap:   #b3411a;
+    --c-tmap-s: #f5e6dc;
+    --c-mlf:    #2f6f4f;
+    --c-mlf-s:  #dce9d8;
+    --c-nia:    #1e3a5f;
+    --c-nia-s:  #dbe3ec;
+    --c-sy:     #b8862c;
+    --c-sy-s:   #f4ead0;
+
+    --font-sans: "Pretendard Variable", Pretendard, "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    --font-display: "Inter", "Pretendard Variable", sans-serif;
+    --font-serif: "Fraunces", "Pretendard Variable", ui-serif, Georgia, serif;
+    --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-sans);
+    color: var(--ink);
+    background: var(--bg);
+    font-size: 17px;
+    line-height: 1.65;
+    letter-spacing: -0.005em;
+  }
+  ul, ol { list-style: none; }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent-soft);
+    transition: border-color 0.15s;
+  }
+  a:hover { border-color: var(--accent); }
+
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  /* ═══ HERO ═══ */
+  .hero {
+    padding: 120px 0 80px;
+  }
+  .hero .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .hero h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(48px, 7vw, 84px);
+    font-weight: 500;
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    margin-top: 24px;
+    color: var(--ink);
+    font-variation-settings: "opsz" 144;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 500;
+    color: var(--accent);
+  }
+  .hero .lede {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    margin-top: 36px;
+    max-width: 720px;
+    font-weight: 400;
+    font-variation-settings: "opsz" 24;
+  }
+  .hero .lede em {
+    font-style: italic;
+    color: var(--accent-2);
+    font-weight: 500;
+  }
+  .hero .meta {
+    margin-top: 44px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .hero .meta a { color: var(--muted); border-bottom-color: transparent; }
+  .hero .meta a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  .hero .meta .sep { color: var(--muted-2); }
+
+  /* ═══ BIG STATEMENT (post-hero attention grabber) ═══ */
+  .statement {
+    background: var(--dark);
+    color: var(--bg);
+    padding: 100px 0;
+    overflow: hidden;
+  }
+  .statement .wrap {
+    position: relative;
+  }
+  .statement .badge {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  .statement h2 {
+    font-family: var(--font-display);
+    font-size: clamp(80px, 12vw, 156px);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.045em;
+    color: var(--bg);
+  }
+  .statement h2 .row {
+    display: block;
+  }
+  .statement h2 .month {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: clamp(14px, 1.5vw, 18px);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 600;
+    vertical-align: super;
+    margin-left: 12px;
+  }
+  .statement .footnote {
+    margin-top: 48px;
+    font-family: var(--font-serif);
+    font-size: 22px;
+    color: rgba(255,255,255,0.75);
+    max-width: 700px;
+    line-height: 1.5;
+    font-style: italic;
+  }
+
+  /* ═══ STATS BAR (impact numbers) ═══ */
+  .stats-bar {
+    background: var(--bg-2);
+    padding: 72px 0;
+  }
+  .stats-bar .stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+  .stats-bar .stat {
+    padding: 0 24px;
+    border-left: 1px solid var(--line);
+  }
+  .stats-bar .stat:first-child { border-left: none; padding-left: 0; }
+  .stats-bar .stat .num {
+    font-family: var(--font-display);
+    font-size: clamp(52px, 7vw, 84px);
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+  .stats-bar .stat .num .sml {
+    font-size: 0.5em;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .stats-bar .stat .num .unit {
+    font-size: 0.45em;
+    color: var(--muted);
+    font-weight: 500;
+    margin-left: 4px;
+  }
+  .stats-bar .stat .label {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 16px;
+    line-height: 1.4;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* ═══ SECTION BASE ═══ */
+  section {
+    padding: 96px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  section.tinted { background: var(--bg-2); }
+  section.plain { background: var(--card); }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 28px;
+    margin-bottom: 56px;
+  }
+  .section-head .no {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.14em;
+    font-weight: 700;
+    padding: 6px 12px;
+    background: var(--accent-soft);
+    border-radius: 4px;
+  }
+  .section-head h2 {
+    font-family: var(--font-serif);
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    font-variation-settings: "opsz" 60;
+  }
+
+  /* ═══ ABOUT ═══ */
+  .about-body p {
+    font-size: 18px;
+    line-height: 1.75;
+    color: var(--ink-soft);
+    margin-bottom: 16px;
+    max-width: 720px;
+  }
+  .about-body p:last-child { margin-bottom: 0; }
+  .about-body strong { color: var(--ink); font-weight: 600; }
+  .about-body em { color: var(--accent); font-style: italic; font-weight: 500; }
+
+  /* ═══ PROJECTS (color-anchored) ═══ */
+  .project {
+    padding: 56px 0;
+    border-top: 1px solid var(--line);
+    position: relative;
+  }
+  .project:first-of-type { border-top: none; padding-top: 0; }
+
+  .project .p-anchor {
+    display: inline-block;
+    padding: 6px 12px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-radius: 4px;
+    margin-bottom: 20px;
+  }
+  .project.c-tmap .p-anchor { background: var(--c-tmap-s); color: var(--c-tmap); }
+  .project.c-mlf .p-anchor  { background: var(--c-mlf-s); color: var(--c-mlf); }
+  .project.c-nia .p-anchor  { background: var(--c-nia-s); color: var(--c-nia); }
+  .project.c-sy .p-anchor   { background: var(--c-sy-s); color: var(--c-sy); }
+
+  .project .p-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 8px;
+  }
+  .project .p-date {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0;
+    white-space: nowrap;
+    padding-top: 12px;
+  }
+  .project h3 {
+    font-family: var(--font-serif);
+    font-size: 42px;
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    color: var(--ink);
+    font-variation-settings: "opsz" 80;
+  }
+  .project.c-tmap h3 em { color: var(--c-tmap); }
+  .project.c-mlf h3 em  { color: var(--c-mlf); }
+  .project.c-nia h3 em  { color: var(--c-nia); }
+  .project.c-sy h3 em   { color: var(--c-sy); }
+
+  .project .p-tagline {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    color: var(--ink-soft);
+    margin-top: 14px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
+    max-width: 700px;
+  }
+
+  /* ═══ VIZ CONTAINERS ═══ */
+  .viz {
+    margin: 40px 0;
+    padding: 32px;
+    background: var(--card);
+    border-radius: 8px;
+    border: 1px solid var(--line);
+  }
+  .viz .viz-label {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: var(--muted);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  .viz svg { width: 100%; height: auto; display: block; }
+
+  /* ═══ METRICS ═══ */
+  .p-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    margin: 32px 0;
+    padding: 24px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .p-metrics .m {
+    padding: 0 16px;
+    border-right: 1px solid var(--line-2);
+  }
+  .p-metrics .m:last-child { border-right: none; }
+  .p-metrics.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .p-metrics .m .n {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+  .p-metrics .m .l {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: var(--muted);
+    margin-top: 10px;
+    line-height: 1.35;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* ═══ P-BODY ═══ */
+  .p-body h4 {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-top: 32px;
+    margin-bottom: 12px;
+  }
+  .p-body p {
+    font-size: 16.5px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 12px;
+  }
+  .p-body p b { color: var(--ink); font-weight: 600; }
+  .p-body ul {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+  }
+  .p-body ul li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 10px;
+  }
+  .p-body ul li::before {
+    content: "→";
+    position: absolute;
+    left: 0; top: 0;
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .project.c-tmap .p-body ul li::before { color: var(--c-tmap); }
+  .project.c-mlf .p-body ul li::before  { color: var(--c-mlf); }
+  .project.c-nia .p-body ul li::before  { color: var(--c-nia); }
+  .project.c-sy .p-body ul li::before   { color: var(--c-sy); }
+  .p-body ul li b { color: var(--ink); font-weight: 600; }
+
+  .callout {
+    background: var(--card);
+    border-left: 3px solid var(--accent);
+    padding: 20px 24px;
+    margin: 24px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .project.c-tmap .callout { border-left-color: var(--c-tmap); }
+  .project.c-mlf .callout  { border-left-color: var(--c-mlf); }
+  .project.c-nia .callout  { border-left-color: var(--c-nia); }
+  .project.c-sy .callout   { border-left-color: var(--c-sy); }
+  .callout .k {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .project.c-tmap .callout .k { color: var(--c-tmap); }
+  .project.c-mlf .callout .k  { color: var(--c-mlf); }
+  .project.c-nia .callout .k  { color: var(--c-nia); }
+  .project.c-sy .callout .k   { color: var(--c-sy); }
+  .callout p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+  .code {
+    font-family: var(--font-mono);
+    font-size: 13.5px;
+    color: var(--ink);
+    background: var(--bg-2);
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+
+  /* ═══ STACK CHIPS ═══ */
+  .stack {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .stack .chip {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    padding: 5px 11px;
+    background: var(--bg-2);
+    color: var(--ink-soft);
+    border-radius: 4px;
+    letter-spacing: 0.01em;
+  }
+  .stack .chip.hi {
+    background: var(--accent-soft);
+    color: var(--accent-2);
+    font-weight: 600;
+  }
+  .project.c-tmap .stack .chip.hi { background: var(--c-tmap-s); color: var(--c-tmap); }
+  .project.c-mlf .stack .chip.hi  { background: var(--c-mlf-s); color: var(--c-mlf); }
+  .project.c-nia .stack .chip.hi  { background: var(--c-nia-s); color: var(--c-nia); }
+  .project.c-sy .stack .chip.hi   { background: var(--c-sy-s); color: var(--c-sy); }
+
+  /* ═══ PR LINKS ═══ */
+  .pr-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 8px;
+  }
+  .pr-links a {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    padding: 12px 16px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  .pr-links a:hover { border-color: var(--c-mlf); }
+  .pr-links a .pr-tag {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--c-mlf);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  .pr-links a.merged {
+    background: #f0f5ee;
+    border-color: #cee0c8;
+  }
+
+  /* ═══ TIMELINE ═══ */
+  .timeline .entry {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 40px;
+    padding: 32px 0;
+    border-top: 1px solid var(--line-2);
+  }
+  .timeline .entry:first-child { border-top: none; padding-top: 0; }
+  .timeline .when {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--muted);
+    padding-top: 6px;
+    line-height: 1.6;
+  }
+  .timeline h3 {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }
+  .timeline .role {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 4px;
+    font-family: var(--font-mono);
+  }
+  .timeline p {
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    margin-top: 10px;
+  }
+  .timeline ul {
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    line-height: 1.65;
+    margin-top: 12px;
+  }
+  .timeline ul li {
+    padding-left: 16px;
+    position: relative;
+    margin-bottom: 6px;
+  }
+  .timeline ul li::before {
+    content: "·";
+    position: absolute;
+    left: 4px; top: 0;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .timeline ul li b { color: var(--ink); font-weight: 600; }
+
+  /* ═══ SKILLS (bottom section) ═══ */
+  .skills-block {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 32px;
+    padding: 18px 0;
+    border-top: 1px solid var(--line);
+    align-items: baseline;
+  }
+  .skills-block:first-child { border-top: none; padding-top: 0; }
+  .skills-block .cat {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .skills-block .list {
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    line-height: 1.65;
+  }
+  .skills-block .list b { color: var(--ink); font-weight: 600; }
+
+  /* ═══ COLOPHON ═══ */
+  footer.colophon {
+    background: var(--dark);
+    color: var(--bg);
+    padding: 120px 0 96px;
+    text-align: center;
+    border: none;
+  }
+  footer.colophon h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(48px, 8vw, 84px);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    color: var(--bg);
+    font-variation-settings: "opsz" 100;
+  }
+  footer.colophon h2 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+  footer.colophon .note {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 22px;
+    color: rgba(255,255,255,0.7);
+    margin-top: 20px;
+  }
+  footer.colophon .cta {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 8px 24px;
+    flex-wrap: wrap;
+    font-family: var(--font-mono);
+    font-size: 14px;
+  }
+  footer.colophon .cta a {
+    color: rgba(255,255,255,0.85);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+  footer.colophon .cta a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  footer.colophon .sig {
+    margin-top: 64px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.1em;
+  }
+
+  @media (max-width: 780px) {
+    .wrap { padding: 0 24px; }
+    .hero { padding: 72px 0 56px; }
+    .statement { padding: 64px 0; }
+    section { padding: 64px 0; }
+    .section-head { flex-direction: column; gap: 12px; margin-bottom: 40px; }
+    .stats-bar .stats { grid-template-columns: repeat(2, 1fr); gap: 32px 0; }
+    .stats-bar .stat { border-left: none; padding: 0; }
+    .stats-bar .stat:nth-child(odd) { border-right: 1px solid var(--line); padding-right: 16px; }
+    .stats-bar .stat:nth-child(even) { padding-left: 16px; }
+    .p-metrics, .p-metrics.cols-3 { grid-template-columns: repeat(2, 1fr); gap: 24px 0; }
+    .p-metrics .m { border-right: none; padding: 8px 0; }
+    .p-metrics .m:nth-child(odd) { border-right: 1px solid var(--line-2); padding-right: 12px; }
+    .p-metrics .m:nth-child(even) { padding-left: 12px; }
+    .project .p-head { flex-direction: column; gap: 8px; }
+    .project .p-date { padding-top: 0; }
+    .project h3 { font-size: 32px; }
+    .timeline .entry { grid-template-columns: 1fr; gap: 12px; }
+    .skills-block { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio · 2026</div>
+    <h1>AI 에이전트가<br/><em>실제로 일하는 곳</em>을<br/>짓고 있습니다.</h1>
+    <p class="lede">
+      에이전트를 만드는 <em>빌더</em>, 안전한 도구 연결을 담당하는 <em>MCP 서버</em>, 품질을 재는 <em>평가 인프라</em>, 팀이 매일 쓰는 <em>개발자 도구</em>까지. Tmap 모빌리티 차량 인포테인먼트와 NIA 범정부 AI 플랫폼, 두 production 빌더에서 이 층을 함께 다루고 있습니다.
+    </p>
+    <div class="meta">
+      <span>이찬영 · Coby</span>
+      <span class="sep">·</span>
+      <span>Forward Deployed Engineer · 4년차</span>
+      <span class="sep">·</span>
+      <a href="mailto:cyl0504@gmail.com">cyl0504@gmail.com</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/coldzero94">github.com/coldzero94</a>
+      <span class="sep">·</span>
+      <a href="./resume.html">Resume</a>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════ BIG STATEMENT ═══════════════════ -->
+<section class="statement" style="border:none;">
+  <div class="wrap">
+    <div class="badge">Shipping in production</div>
+    <h2>
+      <span class="row">Polestar<span class="month">2026.06</span></span>
+      <span class="row">Volvo<span class="month">2026.08</span></span>
+    </h2>
+    <p class="footnote">Tmap 앱과 함께 본인이 설계한 main orchestrator가 두 차량의 인포테인먼트 시스템에 탑재됩니다. 정부망 airgap과 양산 차량이라는 두 극단 환경에 모두 배포해봤습니다.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════ STATS BAR ═══════════════════ -->
+<div class="stats-bar">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat">
+        <div class="num">19</div>
+        <div class="label">Owner<br/>Agents</div>
+      </div>
+      <div class="stat">
+        <div class="num">7,081</div>
+        <div class="label">Cumulative<br/>Releases</div>
+      </div>
+      <div class="stat">
+        <div class="num">58<span class="unit">ms</span></div>
+        <div class="label">Agent Load<br/>(was 17.2s)</div>
+      </div>
+      <div class="stat">
+        <div class="num">3</div>
+        <div class="label">MLflow Upstream<br/>Contributions</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="no">01</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-body">
+      <p>
+        MLOps 플랫폼 회사 <strong>VESSL AI</strong>에서 Forward Deployed Engineer로 일하고 있습니다. 고객 요구사항 분석 → PoC 설계·수행 → 도입·운영까지 사이클을 담당합니다. NIA 범정부 플랫폼(2025.04~)과 Tmap Agent Builder(2025.11~), 두 production AI Agent 빌더 사업을 맡고 있습니다.
+      </p>
+      <p>
+        빌더를 <em>쓰는</em> 사람이 아니라 <strong>빌더 자체를 만들고, 그 위에서 agent · MCP 서버 · 평가 인프라 · 개발자 도구까지 함께 다루는</strong> 엔지니어입니다. Python · Go · TypeScript를 production에서 운영합니다.
+      </p>
+      <p>
+        이전에는 <strong>클래스유 (MAU 70만)</strong>에서 백엔드 성능 최적화와 AGI/LLM 시스템을, <strong>텐핑거스 (460만 다운로드)</strong>에서 정기 구독 결제 시스템 설계·구현과 GCP → AWS 클라우드 마이그레이션을 담당했습니다.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ SELECTED PROJECTS ═══════════════════ -->
+<section class="plain">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="no">02</span>
+      <h2>Selected Projects</h2>
+    </div>
+
+    <!-- ─── Project 1: Tmap Brain ─── -->
+    <article class="project c-tmap">
+      <div class="p-anchor">01 · VESSL AI · Tmap Mobility</div>
+      <div class="p-head">
+        <h3>Tmap Agent Builder <em>(Brain)</em></h3>
+        <span class="p-date">2025.11 – Present</span>
+      </div>
+      <p class="p-tagline">차량 인포테인먼트 AI Agent 빌더 플랫폼. 폴스타·볼보 양산 차량 탑재.</p>
+
+      <div class="p-metrics">
+        <div class="m"><div class="n">19</div><div class="l">Domain agents<br/>(owner)</div></div>
+        <div class="m"><div class="n">7,081</div><div class="l">Cumulative<br/>releases</div></div>
+        <div class="m"><div class="n">171K</div><div class="l">Executions<br/>(7 months)</div></div>
+        <div class="m"><div class="n">110</div><div class="l">Linear issues<br/>closed</div></div>
+      </div>
+
+      <!-- ─── VIZ: Agent network diagram ─── -->
+      <div class="viz">
+        <div class="viz-label">Main Orchestrator · 11 sub-agent-call · node count</div>
+        <svg viewBox="0 0 720 380" style="max-width: 720px; margin: 0 auto;">
+          <defs>
+            <radialGradient id="ctr" cx="50%" cy="50%">
+              <stop offset="0%" stop-color="#f5e6dc" />
+              <stop offset="100%" stop-color="#ffffff" />
+            </radialGradient>
+          </defs>
+          <!-- Links -->
+          <g stroke="#e6e2da" stroke-width="1" fill="none">
+            <line x1="360" y1="190" x2="580" y2="60" />
+            <line x1="360" y1="190" x2="640" y2="130" />
+            <line x1="360" y1="190" x2="670" y2="220" />
+            <line x1="360" y1="190" x2="600" y2="310" />
+            <line x1="360" y1="190" x2="470" y2="350" />
+            <line x1="360" y1="190" x2="330" y2="360" />
+            <line x1="360" y1="190" x2="190" y2="330" />
+            <line x1="360" y1="190" x2="80" y2="260" />
+            <line x1="360" y1="190" x2="60" y2="150" />
+            <line x1="360" y1="190" x2="140" y2="60" />
+            <line x1="360" y1="190" x2="270" y2="30" />
+          </g>
+          <!-- Center: Main Orchestrator -->
+          <circle cx="360" cy="190" r="52" fill="url(#ctr)" stroke="#b3411a" stroke-width="2.5"/>
+          <text x="360" y="184" text-anchor="middle" font-family="Inter" font-size="12" fill="#7a2c11" font-weight="700">MAIN</text>
+          <text x="360" y="200" text-anchor="middle" font-family="Inter" font-size="9.5" fill="#7a2c11" font-weight="600">ORCHESTRATOR</text>
+          <text x="360" y="216" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#b3411a">22 nodes</text>
+
+          <!-- Sub-agents (size proportional to node count) -->
+          <!-- Navigation 74 (largest) -->
+          <g>
+            <circle cx="580" cy="60" r="30" fill="#b3411a"/>
+            <text x="580" y="62" text-anchor="middle" font-family="Inter" font-size="10" fill="#fff" font-weight="700">Navi</text>
+            <text x="580" y="75" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#fff">74</text>
+          </g>
+          <!-- Info 60 -->
+          <g>
+            <circle cx="640" cy="130" r="26" fill="#c25028"/>
+            <text x="640" y="132" text-anchor="middle" font-family="Inter" font-size="10" fill="#fff" font-weight="700">Info</text>
+            <text x="640" y="144" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#fff">60</text>
+          </g>
+          <!-- Weather 28 -->
+          <g>
+            <circle cx="670" cy="220" r="19" fill="#e1867c"/>
+            <text x="670" y="220" text-anchor="middle" font-family="Inter" font-size="9" fill="#fff" font-weight="700">Weather</text>
+            <text x="670" y="231" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff">28</text>
+          </g>
+          <!-- Radio 18 -->
+          <g>
+            <circle cx="600" cy="310" r="16" fill="#e69691"/>
+            <text x="600" y="309" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#fff" font-weight="700">Radio</text>
+            <text x="600" y="319" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#fff">18</text>
+          </g>
+          <!-- News 19 -->
+          <g>
+            <circle cx="470" cy="350" r="16" fill="#e69691"/>
+            <text x="470" y="348" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#fff" font-weight="700">News</text>
+            <text x="470" y="359" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#fff">19</text>
+          </g>
+          <!-- Car-control 13 -->
+          <g>
+            <circle cx="330" cy="360" r="14" fill="#eba9a4"/>
+            <text x="330" y="358" text-anchor="middle" font-family="Inter" font-size="8" fill="#fff" font-weight="700">Car</text>
+            <text x="330" y="368" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#fff">13</text>
+          </g>
+          <!-- App-control 11 -->
+          <g>
+            <circle cx="190" cy="330" r="13" fill="#eba9a4"/>
+            <text x="190" y="329" text-anchor="middle" font-family="Inter" font-size="7.5" fill="#fff" font-weight="700">App</text>
+            <text x="190" y="338" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#fff">11</text>
+          </g>
+          <!-- Music 10 -->
+          <g>
+            <circle cx="80" cy="260" r="13" fill="#eba9a4"/>
+            <text x="80" y="259" text-anchor="middle" font-family="Inter" font-size="8" fill="#fff" font-weight="700">Music</text>
+            <text x="80" y="269" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#fff">10</text>
+          </g>
+          <!-- Setting 9 -->
+          <g>
+            <circle cx="60" cy="150" r="12" fill="#eda9a4"/>
+            <text x="60" y="150" text-anchor="middle" font-family="Inter" font-size="7.5" fill="#fff" font-weight="700">Set</text>
+            <text x="60" y="159" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#fff">9</text>
+          </g>
+          <!-- Phone 44 -->
+          <g>
+            <circle cx="140" cy="60" r="23" fill="#d06341"/>
+            <text x="140" y="62" text-anchor="middle" font-family="Inter" font-size="9.5" fill="#fff" font-weight="700">Phone</text>
+            <text x="140" y="74" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff">44</text>
+          </g>
+          <!-- Message 33 -->
+          <g>
+            <circle cx="270" cy="30" r="20" fill="#d97253"/>
+            <text x="270" y="32" text-anchor="middle" font-family="Inter" font-size="9" fill="#fff" font-weight="700">Msg</text>
+            <text x="270" y="43" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#fff">33</text>
+          </g>
+
+          <!-- Legend -->
+          <g transform="translate(20, 20)">
+            <circle cx="8" cy="8" r="5" fill="#b3411a"/>
+            <text x="20" y="12" font-family="JetBrains Mono" font-size="10" fill="#6b7280">circle size = workflow node count</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="p-body">
+        <h4>Role</h4>
+        <p>빌더 풀스택(FastAPI · agentcore · Next.js 15)과 그 위 <b>11개 도메인 agent 19종</b>을 함께 설계·운영합니다. 7개월간 agentcore runtime · MLflow · MCP · frontend · backend · dev-tunnel · release export · 개발자 도구 8개 영역을 횡단.</p>
+
+        <h4>Highlights</h4>
+        <ul>
+          <li><b>agentcore 패키지 분리</b> — 백엔드에 묶여있던 runtime을 라이브러리 + standalone CLI 두 모드로 분리. YAML 기반 agent 로드 시스템을 설계·구현하면서 runtime 부팅 <b>18.4s → 1.8s</b> · agent 로드 <b>17.2s → 58ms</b> · sub-agent 재파싱 <b>738ms → 57ms</b> 개선 — cProfile로 부팅 시간의 <b>96.5%가 PyYAML pure-Python parser</b>(<span class="code">yaml.safe_load</span>)임을 특정 → C parser 활성화 + lazy load + build-time precompile 캐시로 해결</li>
+          <li><b>tmap-mcp 풀스택 구축</b> — Tmap 내부 시스템(POI · 날씨 · 라디오 등)을 AI 에이전트가 안전하게 호출할 인터페이스로 노출. MCP protocol · 14 tools · pg pool · dual logger를 처음부터 설계</li>
+          <li><b>평가 시스템 3단계로 개선</b> — Smoke Test → TC Runner + LLM Judge (8 provider) → MLflow + 16 Grader (Databricks). 14 도메인 데이터셋 · 누적 70K+ trace</li>
+          <li><b>개발자 라이프사이클 자동화</b> — Claude Skills 5종 CLI 플러그인 (셋업 · 테스트 · 평가 · 이슈 · 프로파일링) + Netskope NPA 자동 reauth (~30초 무인터랙션)</li>
+        </ul>
+
+        <div class="stack">
+          <span class="chip hi">FastAPI</span>
+          <span class="chip hi">Next.js 15</span>
+          <span class="chip hi">MCP SDK v1.19.0</span>
+          <span class="chip">openai-agents</span>
+          <span class="chip">LangChain</span>
+          <span class="chip">Composio</span>
+          <span class="chip">MLflow</span>
+          <span class="chip">Databricks</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">Node.js 18+</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">DynamoDB</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ─── Project 2: MLflow Upstream ─── -->
+    <article class="project c-mlf">
+      <div class="p-anchor">02 · Open Source · Featured Incident</div>
+      <div class="p-head">
+        <h3>MLflow <em>upstream</em> 기여</h3>
+        <span class="p-date">2026.02</span>
+      </div>
+      <p class="p-tagline">사내 STG 사건을 진단하다 upstream 버그를 발견해 보고·수정·기능 제안까지.</p>
+
+      <!-- ─── VIZ: Incident timeline ─── -->
+      <div class="viz">
+        <div class="viz-label">Discovery → Root Cause → Issue → Merged → Feature Proposal</div>
+        <svg viewBox="0 0 720 200" style="max-width: 720px; margin: 0 auto;">
+          <!-- Timeline base line -->
+          <line x1="60" y1="110" x2="660" y2="110" stroke="#e6e2da" stroke-width="2"/>
+          <!-- 5 dots + labels -->
+          <!-- 1. Discovery -->
+          <circle cx="80" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
+          <text x="80" y="70" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Discovery</text>
+          <text x="80" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">UI infinite polling</text>
+          <text x="80" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02</text>
+
+          <!-- 2. Root Cause -->
+          <circle cx="220" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
+          <text x="220" y="70" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Root Cause</text>
+          <text x="220" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">num_spans mismatch</text>
+          <text x="220" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">3–4h debug</text>
+
+          <!-- 3. Issue -->
+          <circle cx="360" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
+          <text x="360" y="70" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Issue Report</text>
+          <text x="360" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">#20595</text>
+          <text x="360" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02.05</text>
+
+          <!-- 4. Merged (highlighted) -->
+          <circle cx="500" cy="110" r="14" fill="#2f6f4f" stroke="#dce9d8" stroke-width="4"/>
+          <text x="500" y="65" text-anchor="middle" font-family="Inter" font-size="13" fill="#14181f" font-weight="700">Merged</text>
+          <text x="500" y="82" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">PR #20596</text>
+          <text x="500" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="700">2026.02.20</text>
+
+          <!-- 5. Feature -->
+          <circle cx="640" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
+          <text x="640" y="70" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Feature Proposal</text>
+          <text x="640" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">PR #21067</text>
+          <text x="640" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02.23</text>
+
+          <!-- Impact -->
+          <text x="360" y="185" text-anchor="middle" font-family="Fraunces" font-size="14" fill="#6b7280" font-style="italic">무한 폴링 발견 → 3–4시간 디버깅으로 root cause 특정 → 보고 → 수정 Merged → 기능 제안까지</text>
+        </svg>
+      </div>
+
+      <div class="p-body">
+        <h4>Situation</h4>
+        <p>Tmap agent가 MLflow로 trace를 남기는데, STG 트래픽이 늘면서 MLflow 관련 문제를 연이어 겪음. <b>(1)</b> MLflow UI에서 trace 상세 페이지가 무한 폴링으로 브라우저 CPU 100% — 2,000+ network request. <b>(2)</b> agentcore runtime에서 async export 큐가 오버플로우로 trace가 조용히 사라짐.</p>
+
+        <h4>Diagnosis</h4>
+        <p>UI 무한 폴링은 3–4시간 디버깅 끝에 root cause를 특정 — <b>메타데이터의 num_spans와 실제 span 개수가 불일치할 때 폴링이 영구 지속</b>되는 로직 버그. 메타 33 spans인데 DB에 32개만 존재하면 무한 반복. 별개로 사내 큐 오버플로우는 runtime 초기화 시점의 환경변수 가드 (<span class="code">MAX_QUEUE_SIZE 1000 → 10000</span>)로 즉시 패치.</p>
+
+        <h4>Upstream Contribution</h4>
+        <div class="pr-links">
+          <a href="https://github.com/mlflow/mlflow/issues/20595">
+            <span class="pr-tag">Issue #20595</span>
+            <span><b>[BUG]</b> Infinite fetch loop in trace detail view when num_spans metadata mismatches actual span count</span>
+          </a>
+          <a href="https://github.com/mlflow/mlflow/pull/20596" class="merged">
+            <span class="pr-tag">PR #20596 · Merged</span>
+            <span><b>Fix</b> 60회 폴링 cap + trace navigation 시 counter 리셋 — 2026-02-20 merged</span>
+          </a>
+          <a href="https://github.com/mlflow/mlflow/pull/21067">
+            <span class="pr-tag">PR #21067</span>
+            <span><b>Feature</b> GetTrace 응답에 <span class="code">spans_complete</span> 플래그 추가 — 백엔드 권위 기반 폴링 종료 제안</span>
+          </a>
+        </div>
+
+        <div class="callout">
+          <div class="k">Related sub-incidents</div>
+          <p>같은 시기에 STG CPU 100% leak (<span class="code">_execute_stream</span>의 <span class="code">RunResultStreaming.cancel()</span> 누락 + MCP pool orphan CancelScope) · output_schema optional field가 LLM 무한 토큰 spin 유발하는 catastrophic timeout도 진단·패치.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- ─── Project 3: NIA Clova GOV ─── -->
+    <article class="project c-nia">
+      <div class="p-anchor">03 · VESSL AI · 네이버 클라우드 컨소시엄</div>
+      <div class="p-head">
+        <h3>NIA <em>범정부</em> AI Agent 빌더</h3>
+        <span class="p-date">2025.04 – Present</span>
+      </div>
+      <p class="p-tagline">행정안전부 주관 초거대 AI 플랫폼. 정부망 airgap 환경 (Zarf + k3s + Milvus).</p>
+
+      <div class="p-metrics">
+        <div class="m"><div class="n">148</div><div class="l">Endpoint parity<br/>Python → Go</div></div>
+        <div class="m"><div class="n">196</div><div class="l">E2E tests<br/>all passing</div></div>
+        <div class="m"><div class="n">−50%</div><div class="l">Airgap build<br/>time</div></div>
+        <div class="m"><div class="n">3,000</div><div class="l">RPS · P95 2ms<br/>AI Gateway</div></div>
+      </div>
+
+      <!-- ─── VIZ: Python vs Go build time ─── -->
+      <div class="viz">
+        <div class="viz-label">On-prem airgap build time — Python (Floyd) vs Go (Clova)</div>
+        <svg viewBox="0 0 720 260" style="max-width: 720px; margin: 0 auto;">
+          <!-- Y axis line -->
+          <line x1="90" y1="20" x2="90" y2="200" stroke="#e6e2da" stroke-width="1"/>
+          <line x1="90" y1="200" x2="680" y2="200" stroke="#e6e2da" stroke-width="1"/>
+
+          <!-- Grid lines -->
+          <line x1="90" y1="60" x2="680" y2="60" stroke="#f2ede2" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="90" y1="130" x2="680" y2="130" stroke="#f2ede2" stroke-width="1" stroke-dasharray="3,3"/>
+
+          <!-- Y axis labels -->
+          <text x="80" y="24" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#94a3b8">40m</text>
+          <text x="80" y="64" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#94a3b8">30m</text>
+          <text x="80" y="134" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#94a3b8">10m</text>
+          <text x="80" y="204" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#94a3b8">0</text>
+
+          <!-- Python bar (40 min) - 180px tall -->
+          <rect x="180" y="20" width="140" height="180" fill="#b3411a" opacity="0.9" rx="4"/>
+          <text x="250" y="12" text-anchor="middle" font-family="Inter" font-size="24" fill="#14181f" font-weight="700">40<tspan font-size="14" fill="#6b7280" font-weight="500">min</tspan></text>
+          <text x="250" y="130" text-anchor="middle" font-family="Inter" font-size="13" fill="#fff" font-weight="600">Python</text>
+          <text x="250" y="148" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" opacity="0.8">Floyd + deps</text>
+          <text x="250" y="222" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#6b7280">Before</text>
+
+          <!-- Go bar (20 min) - 90px tall -->
+          <rect x="450" y="110" width="140" height="90" fill="#1e3a5f" opacity="0.9" rx="4"/>
+          <text x="520" y="102" text-anchor="middle" font-family="Inter" font-size="24" fill="#14181f" font-weight="700">20<tspan font-size="14" fill="#6b7280" font-weight="500">min</tspan></text>
+          <text x="520" y="155" text-anchor="middle" font-family="Inter" font-size="13" fill="#fff" font-weight="600">Go</text>
+          <text x="520" y="173" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" opacity="0.85">single binary</text>
+          <text x="520" y="222" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#6b7280">After</text>
+
+          <!-- Arrow with -50% -->
+          <path d="M 335 100 L 435 100" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow-nia)" stroke-dasharray="4,4"/>
+          <defs>
+            <marker id="arrow-nia" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#1e3a5f"/>
+            </marker>
+          </defs>
+          <text x="385" y="92" text-anchor="middle" font-family="Inter" font-size="15" fill="#1e3a5f" font-weight="700">−50%</text>
+        </svg>
+      </div>
+
+      <div class="p-body">
+        <h4>Migration — Floyd AI (Python) → Clova (Go)</h4>
+        <p>148개 endpoint를 <b>100% parity</b>로 이전하고 196개 E2E 테스트를 전부 통과시켜 2026.01 cut-over 완료.</p>
+
+        <h4>Why Go?</h4>
+        <ul>
+          <li><b>on-prem airgap 빌드 병목 해소</b> — Python deps 해결 + 컨테이너 빌드가 40분 → 20분 (50%↓). Go 단일 바이너리 + Ent ORM type-safe codegen + TypeSpec-first 스키마 우선 설계로 정부망 배포 사이클 반토막</li>
+          <li><b>AI Gateway 신규 구축과 자연 통합</b> — Gateway가 Go 기반 고성능 proxy이므로 백엔드까지 같은 언어로 일관성</li>
+        </ul>
+
+        <h4>AI Gateway (Pipeway)</h4>
+        <p>다중 LLM provider(OpenAI / Anthropic / self-hosted vLLM)를 <b>단일 OpenAI 호환 인터페이스</b>로 통합하는 Go 프록시. <b>3,000 RPS · P95 게이트웨이 오버헤드 평균 2ms · 성공률 99%+</b>. 테넌트별 API Key(AES) · TPM Rate Limit · 토큰 사용량 추적 + 과금 · SSE 스트리밍 · Zarf 폐쇄망 배포 패키지.</p>
+
+        <div class="stack">
+          <span class="chip hi">Go 1.25</span>
+          <span class="chip hi">Ent ORM</span>
+          <span class="chip hi">TypeSpec</span>
+          <span class="chip">Gin</span>
+          <span class="chip">Cobra / Viper</span>
+          <span class="chip">zerolog</span>
+          <span class="chip">crewjam/saml</span>
+          <span class="chip">AWS SDK v2</span>
+          <span class="chip">EKS</span>
+          <span class="chip">Helm</span>
+          <span class="chip hi">Zarf airgap</span>
+          <span class="chip">k3s</span>
+          <span class="chip">Milvus</span>
+          <span class="chip">Casdoor SAML</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ─── Project 4: 서연이화 RAG ─── -->
+    <article class="project c-sy">
+      <div class="p-anchor">04 · VESSL AI · Client PoC (Solo)</div>
+      <div class="p-head">
+        <h3>서연이화 <em>RAG</em> 챗봇</h3>
+        <span class="p-date">2025.09 – 2025.11 · 8주 단독</span>
+      </div>
+      <p class="p-tagline">자동차 부품 설계자를 위한 기술 문서 검색 시스템. 8주 단독 PoC.</p>
+
+      <div class="p-metrics cols-3">
+        <div class="m"><div class="n">71.8<span style="font-size:0.5em;">%</span></div><div class="l">검색 정확도<br/>(목표 70%+)</div></div>
+        <div class="m"><div class="n">1,000+</div><div class="l">테스트셋<br/>LLM 자동 평가</div></div>
+        <div class="m"><div class="n">3</div><div class="l">Domain indexes<br/>(사양·과거차·설계표준)</div></div>
+      </div>
+
+      <!-- ─── VIZ: RAG pipeline ─── -->
+      <div class="viz">
+        <div class="viz-label">Hybrid RAG pipeline · Dense + Sparse → RRF → Reranker → LLM</div>
+        <svg viewBox="0 0 720 260" style="max-width: 720px; margin: 0 auto;">
+          <!-- Query box -->
+          <rect x="20" y="110" width="90" height="40" rx="6" fill="#f4ead0" stroke="#b8862c" stroke-width="1.5"/>
+          <text x="65" y="128" text-anchor="middle" font-family="Inter" font-size="12" fill="#7a5c1e" font-weight="700">Query</text>
+          <text x="65" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#7a5c1e">설계 질문</text>
+
+          <!-- Split arrows -->
+          <path d="M 110 130 L 175 60" stroke="#b8862c" stroke-width="1.5" fill="none" marker-end="url(#arrow-sy)"/>
+          <path d="M 110 130 L 175 200" stroke="#b8862c" stroke-width="1.5" fill="none" marker-end="url(#arrow-sy)"/>
+          <defs>
+            <marker id="arrow-sy" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L6,3 z" fill="#b8862c"/>
+            </marker>
+          </defs>
+
+          <!-- Dense retrieval -->
+          <rect x="185" y="40" width="130" height="60" rx="6" fill="#fff" stroke="#b8862c" stroke-width="1.5"/>
+          <text x="250" y="60" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="700">Dense</text>
+          <text x="250" y="76" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#6b7280">Qwen3-Embedding</text>
+          <text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#6b7280">semantic</text>
+
+          <!-- Sparse retrieval -->
+          <rect x="185" y="180" width="130" height="60" rx="6" fill="#fff" stroke="#b8862c" stroke-width="1.5"/>
+          <text x="250" y="200" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="700">Sparse</text>
+          <text x="250" y="216" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#6b7280">BM25</text>
+          <text x="250" y="230" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#6b7280">keyword</text>
+
+          <!-- Merge arrows -->
+          <path d="M 315 70 L 380 120" stroke="#b8862c" stroke-width="1.5" fill="none" marker-end="url(#arrow-sy)"/>
+          <path d="M 315 210 L 380 140" stroke="#b8862c" stroke-width="1.5" fill="none" marker-end="url(#arrow-sy)"/>
+
+          <!-- RRF -->
+          <rect x="390" y="110" width="80" height="40" rx="6" fill="#b8862c"/>
+          <text x="430" y="128" text-anchor="middle" font-family="Inter" font-size="11" fill="#fff" font-weight="700">RRF</text>
+          <text x="430" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#fff">rank fusion</text>
+
+          <!-- Arrow to reranker -->
+          <path d="M 470 130 L 505 130" stroke="#b8862c" stroke-width="1.5" fill="none" marker-end="url(#arrow-sy)"/>
+
+          <!-- BGE Reranker -->
+          <rect x="510" y="110" width="90" height="40" rx="6" fill="#7a5c1e"/>
+          <text x="555" y="128" text-anchor="middle" font-family="Inter" font-size="11" fill="#fff" font-weight="700">Reranker</text>
+          <text x="555" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#fff">BGE · top-K</text>
+
+          <!-- Arrow to LLM -->
+          <path d="M 600 130 L 635 130" stroke="#b8862c" stroke-width="1.5" fill="none" marker-end="url(#arrow-sy)"/>
+
+          <!-- LLM output -->
+          <rect x="640" y="110" width="70" height="40" rx="6" fill="#14181f"/>
+          <text x="675" y="128" text-anchor="middle" font-family="Inter" font-size="11" fill="#fff" font-weight="700">LLM</text>
+          <text x="675" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#fff">Qwen3-32B</text>
+        </svg>
+      </div>
+
+      <div class="p-body">
+        <h4>Approach</h4>
+        <ul>
+          <li><b>Hybrid RAG (Dense + Sparse)</b> 아키텍처 — 의미 기반과 키워드 기반 검색을 결합</li>
+          <li><b>Reciprocal Rank Fusion (RRF)</b>로 두 검색 결과 통합, <b>BGE Reranker</b>로 top-k 재정렬</li>
+          <li>도메인별 인덱스 분리 + 멀티 인덱스 검색 (사양구성도 · 과거차문제 · 설계표준)</li>
+          <li>LLM 기반 답변 품질 자동 평가 시스템 구축 (1,000+ 테스트셋, 0–100 점수)</li>
+        </ul>
+
+        <div class="callout">
+          <div class="k">Outcome</div>
+          <p>설계자 4명 실제 테스트에서 <b>"업무에 충분히 활용 가능"</b> 평가 · 기존 자료 검색 반나절 → 실시간. PoC 종료.</p>
+        </div>
+
+        <div class="stack">
+          <span class="chip hi">Qwen3-32B-AWQ</span>
+          <span class="chip hi">vLLM</span>
+          <span class="chip hi">Pinecone Serverless</span>
+          <span class="chip">Python 3.12</span>
+          <span class="chip">FastAPI</span>
+          <span class="chip">BGE Reranker</span>
+          <span class="chip">BM25</span>
+          <span class="chip">RRF</span>
+          <span class="chip">A100 GPU</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════ PRIOR ROLES ═══════════════════ -->
+<section class="tinted">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="no">03</span>
+      <h2>Prior Roles</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="entry">
+        <div class="when">2023.08<br/>– 2025.03</div>
+        <div>
+          <h3>클래스유</h3>
+          <div class="role">Backend Engineer · MAU 70만 강의 플랫폼</div>
+          <ul>
+            <li><b>AGI/LLM 시스템</b> — WhisperAI 1,000시간+ 강의 자동 텍스트화 (정확도 95%), MongoDB Vector RAG로 AI 응답 정확도 85% · 수동 작업 90%↓ (LangChain · OpenAI API · AGI 페르소나)</li>
+            <li><b>DB 성능 최적화</b> — MySQL 1.5s→0.5s (67%↓), MongoDB 3.1s→1.2s (61%↓), 권한 검증 API 2.0s→0.6s (70%↓)</li>
+            <li><b>인프라</b> — 푸시 시스템 (AWS SQS · 초당 100건+ · 성공률 99.5%), Agora.io 실시간 스트리밍, Docker · GitHub Actions IDC 무중단 배포</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">2022.04<br/>– 2023.05</div>
+        <div>
+          <h3>텐핑거스</h3>
+          <div class="role">Backend Engineer · 460만 다운로드 데이트 플랫폼</div>
+          <ul>
+            <li><b>정기 구독 결제 시스템 설계·구현</b> — Go/Echo · Lambda · EventBridge · 토스페이먼츠. 성공률 99.5% · 초당 100건+ · 구독 전환율 35% · 월 매출 25%↑</li>
+            <li><b>GCP → AWS 마이그레이션</b> — 5개 핵심 서비스 (App Engine · Push · Cloud SQL · Storage · LB), Blue-Green 무중단 다운타임 0</li>
+            <li>연말 분당 10만 트래픽 대응 (Cloud Run + API 분산), Python 2.7→3.9 + Django→FastAPI 레거시 리팩토링, 랜섬웨어 복구</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ EDUCATION & ACTIVITIES ═══════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="no">04</span>
+      <h2>Education & Activities</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="entry">
+        <div class="when">Education</div>
+        <div>
+          <p style="margin-top: 0;"><b>wecode</b> · Advanced Intensive Coding Bootcamp <span style="color:var(--muted); font-family: var(--font-mono); font-size:12.5px;">2021.12 – 2022.02</span></p>
+          <p><b>중앙대학교</b> · 동물생명공학과 <span style="color:var(--muted); font-family: var(--font-mono); font-size:12.5px;">2013.03 – 2019.08</span></p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">Awards</div>
+        <div>
+          <p style="margin-top: 0;"><b>천하제일 입코딩 대회 with GitHub Copilot · 3rd Place</b> <span style="color:var(--muted); font-family: var(--font-mono); font-size:12.5px;">2025.06.28</span></p>
+          <p><a href="https://lipcoding.kr/">lipcoding.kr</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ SKILLS (moved to bottom) ═══════════════════ -->
+<section class="tinted">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="no">05</span>
+      <h2>Technical Stack</h2>
+    </div>
+
+    <div>
+      <div class="skills-block">
+        <div class="cat">Languages</div>
+        <div class="list"><b>Python</b> · <b>Go</b> · <b>TypeScript</b> / Node.js 18+</div>
+      </div>
+      <div class="skills-block">
+        <div class="cat">AI / LLM</div>
+        <div class="list">openai-agents · LangChain · <b>MCP SDK v1.19.0</b> · Composio · MLflow · Databricks · vLLM</div>
+      </div>
+      <div class="skills-block">
+        <div class="cat">Backend</div>
+        <div class="list">FastAPI · Gin · Express · <b>Ent ORM</b> · SQLAlchemy · Pydantic · <b>TypeSpec</b></div>
+      </div>
+      <div class="skills-block">
+        <div class="cat">Frontend</div>
+        <div class="list">Next.js 15 · React 19</div>
+      </div>
+      <div class="skills-block">
+        <div class="cat">Infra</div>
+        <div class="list">Kubernetes (EKS · k3s) · Helm · <b>Zarf airgap</b> · AWS · GCP · Casdoor SAML</div>
+      </div>
+      <div class="skills-block">
+        <div class="cat">Observability</div>
+        <div class="list">MLflow tracing · JSON 로깅 · Sentry · Datadog</div>
+      </div>
+      <div class="skills-block">
+        <div class="cat">CI/CD</div>
+        <div class="list">GitHub Actions · SAM · Moonrepo</div>
+      </div>
+      <div class="skills-block">
+        <div class="cat">Tools</div>
+        <div class="list">pytest · k6 · locust · py-spy · memray · sshuttle · MCP Inspector</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ COLOPHON ═══════════════════ -->
+<footer class="colophon">
+  <div class="wrap">
+    <h2>Let's <em>talk.</em></h2>
+    <p class="note">읽어주셔서 감사합니다.</p>
+    <div class="cta">
+      <a href="mailto:cyl0504@gmail.com">cyl0504@gmail.com</a>
+      <a href="https://github.com/coldzero94">github.com/coldzero94</a>
+      <a href="https://velog.io/@coldzero">velog.io/@coldzero</a>
+      <a href="./resume.html">Resume →</a>
+    </div>
+    <div class="sig">이찬영 · Coby · Portfolio · 2026</div>
+  </div>
+</footer>
+
+</body>
+</html>
