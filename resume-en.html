@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Chanyoung Lee — AI Agent Platform Engineer · Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+<style>
+  :root {
+    --ink:      #0f172a;
+    --ink-soft: #334155;
+    --muted:    #64748b;
+    --muted-2:  #94a3b8;
+    --line:     #e2e8f0;
+    --line-2:   #f1f5f9;
+    --bg:       #ffffff;
+    --bg-2:     #f8fafc;
+    --accent:   #1e40af;
+    --accent-soft: #eef2ff;
+
+    --font-sans: "Pretendard Variable", Pretendard, "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  body {
+    font-family: var(--font-sans);
+    color: var(--ink);
+    background: var(--bg-2);
+    font-size: 15.5px;
+    line-height: 1.65;
+    letter-spacing: -0.005em;
+    word-break: keep-all;
+  }
+  ul { list-style: none; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.15s; }
+  a:hover { border-color: var(--accent); }
+
+  .page {
+    max-width: 860px;
+    margin: 56px auto;
+    padding: 64px 72px 72px;
+    background: var(--bg);
+    box-shadow: 0 1px 3px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.05);
+    border-radius: 6px;
+  }
+
+  /* ── HEADER ─────────────────────────────────────────────── */
+  header.top {
+    padding-bottom: 32px;
+    border-bottom: 2px solid var(--ink);
+    margin-bottom: 40px;
+  }
+  header.top .name-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  header.top h1 {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+  header.top .yrs {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+    font-weight: 500;
+  }
+  header.top .role {
+    font-size: 17px;
+    color: var(--accent);
+    font-weight: 600;
+    margin-top: 10px;
+    letter-spacing: 0.005em;
+  }
+  header.top .summary {
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    margin-top: 18px;
+    max-width: 680px;
+  }
+  header.top .contact {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 24px;
+  }
+  header.top .contact .item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  header.top .contact .item .k {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: var(--muted-2);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 600;
+    min-width: 42px;
+  }
+  header.top .contact .item .v {
+    font-family: var(--font-mono);
+    color: var(--ink-soft);
+    letter-spacing: -0.005em;
+  }
+  header.top .contact a { color: var(--ink-soft); }
+  header.top .contact a:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* ── SECTION ────────────────────────────────────────────── */
+  section { margin-top: 40px; }
+  section > h2 {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    margin-bottom: 24px;
+  }
+  section > h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+
+  /* ── EXPERIENCE ─────────────────────────────────────────── */
+  .job {
+    margin-bottom: 32px;
+    page-break-inside: avoid;
+  }
+  .job:last-child { margin-bottom: 0; }
+  .job header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+    padding-bottom: 8px;
+    margin-bottom: 6px;
+  }
+  .job header h3 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+  .job header h3 .role {
+    font-weight: 500;
+    color: var(--muted);
+    font-size: 16px;
+    margin-left: 6px;
+  }
+  .job header .dates {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    color: var(--muted);
+    white-space: nowrap;
+    letter-spacing: 0;
+    font-weight: 500;
+    padding: 4px 10px;
+    background: var(--bg-2);
+    border-radius: 4px;
+  }
+  .job .desc {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 4px;
+  }
+
+  .project {
+    margin-top: 20px;
+    padding-left: 20px;
+    border-left: 3px solid var(--line);
+    position: relative;
+  }
+  .project::before {
+    content: "";
+    position: absolute;
+    left: -7px; top: 8px;
+    width: 11px; height: 11px;
+    background: var(--accent);
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px var(--accent-soft);
+  }
+  .project.simple { padding-left: 0; border-left: none; margin-top: 12px; }
+  .project.simple::before { display: none; }
+
+  .project h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.4;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .project h4 .when {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  .project .tagline {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-top: 5px;
+    line-height: 1.55;
+  }
+  .project ul {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.65;
+  }
+  .project ul li {
+    position: relative;
+    padding-left: 16px;
+    margin-top: 8px;
+  }
+  .project ul li::before {
+    content: "▸";
+    position: absolute;
+    left: 0; top: 0;
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .project ul li b { color: var(--ink); font-weight: 600; }
+  .project .mono {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    color: var(--ink);
+    background: var(--bg-2);
+    padding: 1px 6px;
+    border-radius: 3px;
+  }
+
+  /* ── EDU / ACTIVITIES ───────────────────────────────────── */
+  .edu-list, .activity-list {
+    font-size: 14.5px;
+    color: var(--ink-soft);
+  }
+  .edu-list li, .activity-list li {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 24px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line-2);
+  }
+  .edu-list li:last-child, .activity-list li:last-child { border-bottom: none; }
+  .edu-list .when, .activity-list .when {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0;
+    padding-top: 2px;
+  }
+  .activity-list li b { color: var(--ink); font-weight: 600; }
+
+  /* ── SKILLS ─────────────────────────────────────────────── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 32px;
+  }
+  .skills-row {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 16px;
+    align-items: baseline;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--line-2);
+  }
+  .skills-row:last-child { border-bottom: none; }
+  .skills-row .k {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .skills-row .v {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .skills-row .v b { color: var(--ink); font-weight: 600; }
+
+  /* ── PRINT ──────────────────────────────────────────────── */
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    body { font-size: 10pt; background: var(--bg); }
+    .page {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    header.top h1 { font-size: 22pt; }
+    header.top .role { font-size: 11pt; }
+    section > h2 { font-size: 9pt; }
+    a { color: var(--ink); border-bottom: none; }
+    .job, .project { page-break-inside: avoid; }
+    .job header .dates { background: transparent; padding: 0; }
+    .project::before { display: none; }
+    .project { padding-left: 12px; border-left: 2px solid var(--line); }
+  }
+
+  @media (max-width: 780px) {
+    body { font-size: 15px; }
+    .page { margin: 0; padding: 40px 24px; border-radius: 0; box-shadow: none; }
+    header.top .name-row { flex-direction: column; gap: 6px; }
+    header.top .contact { grid-template-columns: 1fr; }
+    .job header { flex-direction: column; gap: 6px; }
+    .skills-grid { grid-template-columns: 1fr; gap: 4px; }
+    .skills-row { grid-template-columns: 1fr; gap: 2px; padding: 8px 0; }
+    .edu-list li, .activity-list li { grid-template-columns: 1fr; gap: 2px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <header class="top">
+    <div class="name-row">
+      <h1>Chanyoung Lee</h1>
+      <span class="yrs">Seoul, Korea · <a href="./resume.html">KO</a></span>
+    </div>
+    <div class="role">AI Agent Platform Engineer · Forward Deployed Engineer</div>
+    <p class="summary">A 4th-year engineer building AI agent builders in two very different environments — production vehicles (Tmap) and an air-gapped government cloud (NIA).<br/>I work across the whole stack: the builder itself, the agents on top of it, MCP servers, evaluation infrastructure, and developer tooling.</p>
+    <div class="contact">
+      <div class="item"><span class="k">Email</span><span class="v">cyl0504@gmail.com</span></div>
+      <div class="item"><span class="k">GitHub</span><a class="v" href="https://github.com/coldzero94">coldzero94</a></div>
+      <div class="item"><span class="k">Blog</span><a class="v" href="https://velog.io/@coldzero">velog.io/@coldzero</a></div>
+      <div class="item"><span class="k">Portf.</span><a class="v" href="./en.html">Portfolio →</a></div>
+    </div>
+  </header>
+
+  <section class="experience">
+    <h2>Experience</h2>
+
+    <article class="job">
+      <header>
+        <h3>VESSL AI <span class="role">· Forward Deployed Engineer</span></h3>
+        <span class="dates">2025.04 – Present</span>
+      </header>
+      <p class="desc">An MLOps platform company. I own the FDE cycle end to end — requirements analysis → PoC design &amp; delivery → adoption &amp; operations. Running the NIA pan-government platform (since 25.04) and Tmap Agent Builder (since 25.11) in parallel.</p>
+
+      <div class="project">
+        <h4>Tmap Agent Builder (Brain) <span class="when">2025.11 –</span></h4>
+        <p class="tagline">In-car infotainment AI agent builder · shipping in Polestar (26.06) and Volvo (26.08) production vehicles</p>
+        <ul>
+          <li>Design and operate the builder full stack (FastAPI · agentcore · Next.js 15) and 19 agents across 11 domains — <b>7,081 cumulative releases · 170K executions</b> on my agents, 110 Linear issues closed in 7 months</li>
+          <li>Split the runtime out of the backend into the <span class="mono">agentcore</span> package and built its YAML-based agent loading — runtime boot <b>18.4s → 1.8s</b> · agent load <b>17.2s → 58ms</b> (cProfile pinned 96.5% of boot time to PyYAML's pure-Python parser → C parser + lazy load + precompile cache)</li>
+          <li>Built <span class="mono">tmap-mcp</span> full stack — exposing Tmap internal systems as a safe interface for AI agents (MCP protocol · 14 tools · pg pool · dual logger, Node.js · Express · MCP SDK v1.19.0). Also built the Hyundai engine MCP and Tmap PoC MCP</li>
+          <li><b>Evolved the evaluation system in three stages</b> — Smoke → TC Runner + LLM Judge (8 providers) → MLflow + 16 Graders (Databricks), 70K+ traces accumulated</li>
+          <li><b>Automated the agent development lifecycle</b> — 5 Claude Skills CLIs (setup · test · eval · issue · profiling) + Netskope NPA auto-reauth (sshuttle + 1Password TOTP, ~30s)</li>
+          <li><b>STG production incident response + MLflow upstream contribution</b> — diagnosed silent trace loss from an MLflow async-export queue overflow and patched it with an env-var guard at runtime init. Root-caused an MLflow trace-polling infinite loop found while debugging Tmap and reported/fixed it upstream (<a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a>). Also diagnosed and patched an STG CPU 100% leak and output_schema-driven infinite token generation</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h4>NIA Pan-Government AI Agent Builder (Clova Studio GOV) <span class="when">2025.04 –</span></h4>
+        <p class="tagline">A pan-government hyperscale AI platform led by the Ministry of the Interior and Safety · Naver Cloud consortium · air-gapped government network (Zarf + k3s + Milvus) · <a href="https://www.youtube.com/watch?v=zOyTWRW-2ZM">Press coverage (MBC 14F) ↗</a></p>
+        <ul>
+          <li>Ported Floyd AI (Python/FastAPI) → Clova in Go — <b>148-endpoint parity · 196 E2E tests passing</b>, cut over 2026.01</li>
+          <li>Air-gapped build <b>40min → 20min (−50%)</b> — Go single binary + Ent ORM + TypeSpec-first schema design (stack unified with the AI Gateway)</li>
+          <li>Built the AI Gateway (Pipeway) Go proxy — <b>3,000 RPS · avg 2ms P95 overhead · 99%+ success</b>. One OpenAI-compatible interface over multiple LLM providers + per-tenant API keys · rate limits · token metering + SSE streaming + Zarf air-gap packaging</li>
+          <li>OOP <b>4-layer architecture (Controller→Service→Repository→Domain) · interfaces · singletons</b>, structured errors via <span class="mono">derror</span>, and Casdoor SAML SSO in production</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h4>Seoyon E-Hwa RAG Chatbot PoC <span class="when">2025.09 – 2025.11 · 8 weeks solo</span></h4>
+        <p class="tagline">Automotive design-document search · ran the full cycle solo, from requirements to final report (PoC complete)</p>
+        <ul>
+          <li><b>71.8%</b> retrieval accuracy (70% target), with a 1,000+ case LLM auto-evaluation pipeline</li>
+          <li>Hybrid RAG (dense + sparse) + RRF + BGE reranker + per-domain indexes (Qwen3-32B-AWQ · vLLM · Pinecone Serverless · A100)</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <header>
+        <h3>ClassU <span class="role">· Backend Lead</span></h3>
+        <span class="dates">2023.08 – 2025.03</span>
+      </header>
+      <p class="desc">An online course platform — 700K MAU, 45% average completion rate.</p>
+      <div class="project simple">
+        <ul>
+          <li>Auto-transcribed 1,000+ hours of lectures with WhisperAI (<b>95%</b> accuracy); MongoDB Vector RAG hit 85% answer accuracy and cut manual work <b>90%</b> (LangChain · OpenAI API · AGI persona system)</li>
+          <li>DB performance — MySQL 1.5s→0.5s (<b>−67%</b>), MongoDB 3.1s→1.2s (<b>−61%</b>), auth-check API 2.0s→0.6s (<b>−70%</b>) · connection-pool tuning cut resources <b>40%</b></li>
+          <li>Push system (AWS SQS, 100+/s, <b>99.5%</b> delivery) + Agora.io live streaming + permission model + zero-downtime IDC deploys via Docker · GitHub Actions</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <header>
+        <h3>Tenfingers <span class="role">· Backend Engineer</span></h3>
+        <span class="dates">2022.04 – 2023.05</span>
+      </header>
+      <p class="desc">A dating platform with 4.6M downloads.</p>
+      <div class="project simple">
+        <ul>
+          <li>Designed and built the subscription billing system (Go/Echo · Lambda · EventBridge · Toss Payments) — <b>99.5%</b> success rate, 100+/s, <b>35%</b> subscription conversion, monthly revenue <b>+25%</b></li>
+          <li>GCP → AWS migration (5 core services: App Engine · Push · Cloud SQL · Storage · LB) — Blue-Green, <b>zero downtime</b></li>
+          <li>Handled <b>100K req/min</b> year-end traffic (Cloud Run · API fan-out), Python 2.7→3.9 · Django→FastAPI legacy refactor, ransomware recovery</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="edu">
+    <h2>Education</h2>
+    <ul class="edu-list">
+      <li><span class="when">2021.12 – 2022.02</span> <span>wecode — Advanced Intensive Coding Bootcamp</span></li>
+      <li><span class="when">2013.03 – 2019.08</span> <span>Chung-Ang University · Animal Science &amp; Technology</span></li>
+    </ul>
+  </section>
+
+  <section class="activities">
+    <h2>Awards & Open Source</h2>
+    <ul class="activity-list">
+      <li><span class="when">2026.02</span> <span><b>MLflow upstream open-source contribution</b> — <a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a></span></li>
+      <li><span class="when">2025.06.28</span> <span><b>National Lip-Coding Championship with GitHub Copilot · 3rd Place</b> — <a href="https://lipcoding.kr/">lipcoding.kr</a></span></li>
+    </ul>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div>
+        <div class="skills-row"><span class="k">Lang</span><span class="v">Python · Go · TypeScript / Node.js 18+</span></div>
+        <div class="skills-row"><span class="k">AI/LLM</span><span class="v">openai-agents · LangChain · MCP SDK v1.19.0 · Composio · MLflow · Databricks · vLLM</span></div>
+        <div class="skills-row"><span class="k">Backend</span><span class="v">FastAPI · Gin · Express · Ent ORM · SQLAlchemy · Pydantic · TypeSpec</span></div>
+        <div class="skills-row"><span class="k">Frontend</span><span class="v">Next.js 15 · React 19</span></div>
+      </div>
+      <div>
+        <div class="skills-row"><span class="k">Infra</span><span class="v">Kubernetes (EKS · k3s) · Helm · Zarf airgap · Terraform · AWS · GCP · Casdoor SAML</span></div>
+        <div class="skills-row"><span class="k">Obs.</span><span class="v">MLflow tracing · Sentry · Datadog</span></div>
+        <div class="skills-row"><span class="k">CI/CD</span><span class="v">GitHub Actions · SAM · Moonrepo</span></div>
+        <div class="skills-row"><span class="k">Tools</span><span class="v">pytest · k6 · locust · py-spy · memray · sshuttle</span></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>
