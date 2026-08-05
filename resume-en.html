@@ -312,24 +312,30 @@
 
   /* ── PRINT ──────────────────────────────────────────────── */
   @media print {
-    @page { size: A4; margin: 12mm; }
-    body { font-size: 10pt; background: var(--bg); }
-    .page {
-      max-width: none;
-      margin: 0;
-      padding: 0;
-      border: none;
-      border-radius: 0;
-      box-shadow: none;
-    }
-    header.top h1 { font-size: 22pt; }
-    header.top .role { font-size: 11pt; }
-    section > h2 { font-size: 9pt; }
-    a { color: var(--ink); border-bottom: none; }
-    .job, .project { page-break-inside: avoid; }
+    @page { size: A4; margin: 13mm 13mm 15mm; }
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { font-size: 10.5pt; background: #fff; line-height: 1.55; }
+    .page { max-width: none; margin: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; }
+    .lang-toggle { display: none !important; }
+    header.top { padding-bottom: 14px; margin-bottom: 20px; }
+    header.top h1 { font-size: 24pt; }
+    header.top .role { font-size: 12pt; }
+    header.top .summary { font-size: 10pt; }
+    header.top .contact { margin-top: 14px; }
+    section { margin-top: 22px; }
+    section > h2 { font-size: 9pt; break-after: avoid; }
+    .job { margin-bottom: 18px; break-inside: auto; }
+    .job header { break-after: avoid; }
+    .job header h3 { font-size: 13pt; }
     .job header .dates { background: transparent; padding: 0; }
-    .project::before { display: none; }
-    .project { padding-left: 12px; border-left: 2px solid var(--line); }
+    .project { margin-top: 12px; }
+    .project h4 { break-after: avoid; }
+    .project .tagline { break-after: avoid; }
+    .project ul li { break-inside: avoid; }
+    .project ul { font-size: 9.5pt; }
+    .edu-list li, .activity-list li, .skills-row { break-inside: avoid; }
+    .skills-grid { break-inside: avoid; }
+    a { color: var(--ink); border-bottom: none; }
   }
 
   @media (max-width: 780px) {
@@ -354,13 +360,14 @@
   .lang-toggle a { padding: 6px 13px; border-radius: 999px; color: var(--muted); border-bottom: none; }
   .lang-toggle a:hover { color: var(--ink); border-bottom: none; }
   .lang-toggle a.active { background: var(--accent); color: #fff; }
+  .lang-toggle .lt-div { width: 1px; background: var(--line); margin: 5px 2px; }
+  .lang-toggle a.pdf { color: var(--accent); font-weight: 700; }
   .lang-toggle a.active:hover { color: #fff; }
-  @media print { .lang-toggle { display: none; } }
 </style>
 </head>
 <body>
 
-<nav class="lang-toggle"><a href="./resume.html">KO</a><a class="active" href="./resume-en.html">EN</a></nav>
+<nav class="lang-toggle"><a href="./resume.html">KO</a><a class="active" href="./resume-en.html">EN</a><span class="lt-div"></span><a class="pdf" href="./chanyoung-lee-resume-en.pdf" download>PDF ↓</a></nav>
 
 
 <div class="page">

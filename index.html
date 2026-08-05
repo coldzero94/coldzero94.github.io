@@ -690,12 +690,32 @@
   .lang-toggle a { padding: 6px 13px; border-radius: 999px; color: var(--muted); border-bottom: none; }
   .lang-toggle a:hover { color: var(--ink); border-bottom: none; }
   .lang-toggle a.active { background: var(--ink); color: var(--bg); }
+  .lang-toggle .lt-div { width: 1px; background: var(--line); margin: 5px 2px; }
+  .lang-toggle a.pdf { color: var(--accent); font-weight: 700; }
   .lang-toggle a.active:hover { color: var(--bg); }
+
+  @media print {
+    @page { size: A4; margin: 0; }
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .lang-toggle { display: none; }
+    .wrap { max-width: 100%; padding: 0 14mm; }
+    .hero { padding: 18mm 0 12mm; }
+    .statement { padding: 13mm 0; }
+    .stats-bar { padding: 9mm 0; }
+    section { padding: 11mm 0; }
+    .section-head { margin-bottom: 8mm; break-after: avoid; }
+    .project { padding: 8mm 0; }
+    .project .p-head, .project h3, .p-body h4 { break-after: avoid; }
+    .viz, .p-metrics, .callout, .pr-links a, .skills-block, .timeline .entry, .stats-bar .stats { break-inside: avoid; }
+    .p-body ul li { break-inside: avoid; }
+    .stack { break-inside: avoid; }
+    footer.colophon { padding: 16mm 0; }
+  }
 </style>
 </head>
 <body>
 
-<nav class="lang-toggle"><a class="active" href="./">KO</a><a href="./en.html">EN</a></nav>
+<nav class="lang-toggle"><a class="active" href="./">KO</a><a href="./en.html">EN</a><span class="lt-div"></span><a class="pdf" href="./chanyoung-lee-portfolio-ko.pdf" download>PDF ↓</a></nav>
 
 
 <!-- ═══════════════════ HERO ═══════════════════ -->

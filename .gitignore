@@ -2,6 +2,11 @@
 deck-stage.js
 deck-old.html
 portfolio.html
+resume-en.html.bak
 .DS_Store
 *.pdf
 *.json
+!chanyoung-lee-resume-ko.pdf
+!chanyoung-lee-resume-en.pdf
+!chanyoung-lee-portfolio-ko.pdf
+!chanyoung-lee-portfolio-en.pdf
