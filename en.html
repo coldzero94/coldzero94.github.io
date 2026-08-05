@@ -678,9 +678,25 @@
     .timeline .entry { grid-template-columns: 1fr; gap: 12px; }
     .skills-block { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
   }
+
+  /* ── LANG TOGGLE ── */
+  .lang-toggle {
+    position: fixed; top: 18px; right: 18px; z-index: 1000;
+    display: flex; background: var(--card);
+    border: 1px solid var(--line); border-radius: 999px; padding: 3px;
+    box-shadow: 0 2px 14px rgba(20,24,31,0.12);
+    font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+  }
+  .lang-toggle a { padding: 6px 13px; border-radius: 999px; color: var(--muted); border-bottom: none; }
+  .lang-toggle a:hover { color: var(--ink); border-bottom: none; }
+  .lang-toggle a.active { background: var(--ink); color: var(--bg); }
+  .lang-toggle a.active:hover { color: var(--bg); }
 </style>
 </head>
 <body>
+
+<nav class="lang-toggle"><a href="./">KO</a><a class="active" href="./en.html">EN</a></nav>
+
 
 <!-- ═══════════════════ HERO ═══════════════════ -->
 <header class="hero">
@@ -693,13 +709,13 @@
     <div class="meta">
       <span>Chanyoung Lee · Coby</span>
       <span class="sep">·</span>
-      <span>Forward Deployed Engineer · 4th year</span>
+      <span>Forward Deployed Engineer · 4 yrs</span>
       <span class="sep">·</span>
       <a href="mailto:cyl0504@gmail.com">cyl0504@gmail.com</a>
       <span class="sep">·</span>
       <a href="https://github.com/coldzero94">github.com/coldzero94</a>
       <span class="sep">·</span>
-      <a href="./resume-en.html">Resume</a> <span class="sep">·</span> <a href="./">KO</a>
+      <a href="./resume-en.html">Resume</a>
     </div>
   </div>
 </header>
@@ -893,7 +909,7 @@
 
       <div class="p-body">
         <h4>Role</h4>
-        <p>I design and operate both the builder full stack (FastAPI · agentcore · Next.js 15) and <b>19 agents across 11 domains</b> on top of it — working across 8 areas over 7 months: agentcore runtime · MLflow · MCP · frontend · backend · dev-tunnel · release export · developer tooling.</p>
+        <p>I design and operate both the full builder stack (FastAPI · agentcore · Next.js 15) and <b>19 agents across 11 domains</b> on top of it — working across 8 areas over 7 months: agentcore runtime · MLflow · MCP · frontend · backend · dev-tunnel · release export · developer tooling.</p>
 
         <h4>Highlights</h4>
         <ul>
@@ -1122,7 +1138,7 @@
 
         <h4>Why Go?</h4>
         <ul>
-          <li><b>Killed the air-gapped build bottleneck</b> — dependency resolution + container build went 40min → 20min (−50%). Go single binary + Ent ORM type-safe codegen + TypeSpec-first schema design halved the government-network deploy cycle</li>
+          <li><b>Eliminated the air-gapped build bottleneck</b> — dependency resolution + container build went 40min → 20min (−50%). Go single binary + Ent ORM type-safe codegen + TypeSpec-first schema design halved the government-network deploy cycle</li>
           <li><b>Natural fit with the new AI Gateway</b> — the gateway is a high-performance Go proxy, so the backend stayed in the same language</li>
         </ul>
 

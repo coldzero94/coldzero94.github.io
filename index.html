@@ -678,9 +678,25 @@
     .timeline .entry { grid-template-columns: 1fr; gap: 12px; }
     .skills-block { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
   }
+
+  /* ── LANG TOGGLE ── */
+  .lang-toggle {
+    position: fixed; top: 18px; right: 18px; z-index: 1000;
+    display: flex; background: var(--card);
+    border: 1px solid var(--line); border-radius: 999px; padding: 3px;
+    box-shadow: 0 2px 14px rgba(20,24,31,0.12);
+    font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+  }
+  .lang-toggle a { padding: 6px 13px; border-radius: 999px; color: var(--muted); border-bottom: none; }
+  .lang-toggle a:hover { color: var(--ink); border-bottom: none; }
+  .lang-toggle a.active { background: var(--ink); color: var(--bg); }
+  .lang-toggle a.active:hover { color: var(--bg); }
 </style>
 </head>
 <body>
+
+<nav class="lang-toggle"><a class="active" href="./">KO</a><a href="./en.html">EN</a></nav>
+
 
 <!-- ═══════════════════ HERO ═══════════════════ -->
 <header class="hero">
@@ -700,8 +716,6 @@
       <a href="https://github.com/coldzero94">github.com/coldzero94</a>
       <span class="sep">·</span>
       <a href="./resume.html">Resume</a>
-      <span class="sep">·</span>
-      <a href="./en.html">EN</a>
     </div>
   </div>
 </header>
