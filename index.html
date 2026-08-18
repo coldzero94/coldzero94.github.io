@@ -7,7 +7,7 @@
 <title>이찬영 — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 
 <style>
@@ -38,9 +38,9 @@
     --c-sy:     #b8862c;
     --c-sy-s:   #f4ead0;
 
-    --font-sans: "Pretendard Variable", Pretendard, "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-    --font-display: "Inter", "Pretendard Variable", sans-serif;
-    --font-serif: "Fraunces", "Noto Serif KR", "Pretendard Variable", ui-serif, Georgia, serif;
+    --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    --font-display: var(--font-sans);
+    --font-serif: var(--font-sans);
     --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
   }
 
@@ -86,16 +86,14 @@
   .hero h1 {
     font-family: var(--font-serif);
     font-size: clamp(48px, 7vw, 84px);
-    font-weight: 500;
+    font-weight: 700;
     line-height: 1.08;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.03em;
     margin-top: 24px;
     color: var(--ink);
-    font-variation-settings: "opsz" 144;
   }
   .hero h1 em {
-    font-style: italic;
-    font-weight: 500;
+    font-style: normal;
     color: var(--accent);
   }
   .hero .lede {
@@ -106,12 +104,11 @@
     margin-top: 36px;
     max-width: 720px;
     font-weight: 400;
-    font-variation-settings: "opsz" 24;
   }
   .hero .lede em {
-    font-style: italic;
+    font-style: normal;
     color: var(--accent-2);
-    font-weight: 500;
+    font-weight: 600;
   }
   .hero .meta {
     margin-top: 44px;
@@ -172,7 +169,6 @@
     color: rgba(255,255,255,0.75);
     max-width: 700px;
     line-height: 1.5;
-    font-style: italic;
   }
 
   /* ═══ STATS BAR (impact numbers) ═══ */
@@ -247,10 +243,9 @@
   .section-head h2 {
     font-family: var(--font-serif);
     font-size: 40px;
-    font-weight: 500;
-    letter-spacing: -0.015em;
+    font-weight: 700;
+    letter-spacing: -0.02em;
     color: var(--ink);
-    font-variation-settings: "opsz" 60;
   }
 
   /* ═══ ABOUT ═══ */
@@ -263,7 +258,7 @@
   }
   .about-body p:last-child { margin-bottom: 0; }
   .about-body strong { color: var(--ink); font-weight: 600; }
-  .about-body em { color: var(--accent); font-style: italic; font-weight: 500; }
+  .about-body em { color: var(--accent); font-style: normal; font-weight: 600; }
 
   /* ═══ PROJECTS (color-anchored) ═══ */
   .project {
@@ -310,11 +305,10 @@
   .project h3 {
     font-family: var(--font-serif);
     font-size: 42px;
-    font-weight: 500;
-    letter-spacing: -0.015em;
+    font-weight: 700;
+    letter-spacing: -0.025em;
     line-height: 1.1;
     color: var(--ink);
-    font-variation-settings: "opsz" 80;
   }
   .project.c-tmap h3 em { color: var(--c-tmap); }
   .project.c-mlf h3 em  { color: var(--c-mlf); }
@@ -326,7 +320,6 @@
     font-size: 20px;
     color: var(--ink-soft);
     margin-top: 14px;
-    font-style: italic;
     font-weight: 400;
     line-height: 1.5;
     max-width: 700px;
@@ -545,7 +538,7 @@
   .timeline h3 {
     font-family: var(--font-serif);
     font-size: 26px;
-    font-weight: 500;
+    font-weight: 600;
     color: var(--ink);
     letter-spacing: -0.02em;
   }
@@ -617,18 +610,16 @@
   footer.colophon h2 {
     font-family: var(--font-serif);
     font-size: clamp(48px, 8vw, 84px);
-    font-weight: 500;
+    font-weight: 700;
     letter-spacing: -0.03em;
     color: var(--bg);
-    font-variation-settings: "opsz" 100;
   }
   footer.colophon h2 em {
-    font-style: italic;
+    font-style: normal;
     color: var(--accent);
   }
   footer.colophon .note {
     font-family: var(--font-serif);
-    font-style: italic;
     font-size: 22px;
     color: rgba(255,255,255,0.7);
     margin-top: 20px;
@@ -847,75 +838,75 @@
           </g>
           <!-- Center: Main Orchestrator -->
           <circle cx="360" cy="190" r="52" fill="url(#ctr)" stroke="#b3411a" stroke-width="2.5"/>
-          <text x="360" y="184" text-anchor="middle" font-family="Inter" font-size="12" fill="#7a2c11" font-weight="700">MAIN</text>
-          <text x="360" y="200" text-anchor="middle" font-family="Inter" font-size="9.5" fill="#7a2c11" font-weight="600">ORCHESTRATOR</text>
+          <text x="360" y="184" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#7a2c11" font-weight="700">MAIN</text>
+          <text x="360" y="200" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="9.5" fill="#7a2c11" font-weight="600">ORCHESTRATOR</text>
           <text x="360" y="216" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#b3411a">22 nodes</text>
 
           <!-- Sub-agents (size proportional to node count) -->
           <!-- Navigation 74 (largest) -->
           <g>
             <circle cx="580" cy="60" r="30" fill="#b3411a"/>
-            <text x="580" y="62" text-anchor="middle" font-family="Inter" font-size="10" fill="#fff" font-weight="700">Navi</text>
+            <text x="580" y="62" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="10" fill="#fff" font-weight="700">Navi</text>
             <text x="580" y="75" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#fff">74</text>
           </g>
           <!-- Info 60 -->
           <g>
             <circle cx="640" cy="130" r="26" fill="#c25028"/>
-            <text x="640" y="132" text-anchor="middle" font-family="Inter" font-size="10" fill="#fff" font-weight="700">Info</text>
+            <text x="640" y="132" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="10" fill="#fff" font-weight="700">Info</text>
             <text x="640" y="144" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#fff">60</text>
           </g>
           <!-- Weather 28 -->
           <g>
             <circle cx="670" cy="220" r="19" fill="#e1867c"/>
-            <text x="670" y="220" text-anchor="middle" font-family="Inter" font-size="9" fill="#fff" font-weight="700">Weather</text>
+            <text x="670" y="220" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="9" fill="#fff" font-weight="700">Weather</text>
             <text x="670" y="231" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff">28</text>
           </g>
           <!-- Radio 18 -->
           <g>
             <circle cx="600" cy="310" r="16" fill="#e69691"/>
-            <text x="600" y="309" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#fff" font-weight="700">Radio</text>
+            <text x="600" y="309" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="8.5" fill="#fff" font-weight="700">Radio</text>
             <text x="600" y="319" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#fff">18</text>
           </g>
           <!-- News 19 -->
           <g>
             <circle cx="470" cy="350" r="16" fill="#e69691"/>
-            <text x="470" y="348" text-anchor="middle" font-family="Inter" font-size="8.5" fill="#fff" font-weight="700">News</text>
+            <text x="470" y="348" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="8.5" fill="#fff" font-weight="700">News</text>
             <text x="470" y="359" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#fff">19</text>
           </g>
           <!-- Car-control 13 -->
           <g>
             <circle cx="330" cy="360" r="14" fill="#eba9a4"/>
-            <text x="330" y="358" text-anchor="middle" font-family="Inter" font-size="8" fill="#fff" font-weight="700">Car</text>
+            <text x="330" y="358" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="8" fill="#fff" font-weight="700">Car</text>
             <text x="330" y="368" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#fff">13</text>
           </g>
           <!-- App-control 11 -->
           <g>
             <circle cx="190" cy="330" r="13" fill="#eba9a4"/>
-            <text x="190" y="329" text-anchor="middle" font-family="Inter" font-size="7.5" fill="#fff" font-weight="700">App</text>
+            <text x="190" y="329" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="7.5" fill="#fff" font-weight="700">App</text>
             <text x="190" y="338" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#fff">11</text>
           </g>
           <!-- Music 10 -->
           <g>
             <circle cx="80" cy="260" r="13" fill="#eba9a4"/>
-            <text x="80" y="259" text-anchor="middle" font-family="Inter" font-size="8" fill="#fff" font-weight="700">Music</text>
+            <text x="80" y="259" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="8" fill="#fff" font-weight="700">Music</text>
             <text x="80" y="269" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#fff">10</text>
           </g>
           <!-- Setting 9 -->
           <g>
             <circle cx="60" cy="150" r="12" fill="#eda9a4"/>
-            <text x="60" y="150" text-anchor="middle" font-family="Inter" font-size="7.5" fill="#fff" font-weight="700">Set</text>
+            <text x="60" y="150" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="7.5" fill="#fff" font-weight="700">Set</text>
             <text x="60" y="159" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#fff">9</text>
           </g>
           <!-- Phone 44 -->
           <g>
             <circle cx="140" cy="60" r="23" fill="#d06341"/>
-            <text x="140" y="62" text-anchor="middle" font-family="Inter" font-size="9.5" fill="#fff" font-weight="700">Phone</text>
+            <text x="140" y="62" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="9.5" fill="#fff" font-weight="700">Phone</text>
             <text x="140" y="74" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff">44</text>
           </g>
           <!-- Message 33 -->
           <g>
             <circle cx="270" cy="30" r="20" fill="#d97253"/>
-            <text x="270" y="32" text-anchor="middle" font-family="Inter" font-size="9" fill="#fff" font-weight="700">Msg</text>
+            <text x="270" y="32" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="9" fill="#fff" font-weight="700">Msg</text>
             <text x="270" y="43" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#fff">33</text>
           </g>
 
@@ -951,42 +942,42 @@
 
             <!-- Center: agentcore package -->
             <rect x="260" y="30" width="200" height="250" rx="10" fill="#ffffff" stroke="#b3411a" stroke-width="2"/>
-            <text x="360" y="56" text-anchor="middle" font-family="Inter" font-size="16" fill="#14181f" font-weight="700">agentcore</text>
+            <text x="360" y="56" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="16" fill="#14181f" font-weight="700">agentcore</text>
             <text x="360" y="72" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#6b7280">Python package</text>
 
             <rect x="275" y="84" width="170" height="40" rx="6" fill="#faf1ea"/>
-            <text x="360" y="101" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="600">core</text>
+            <text x="360" y="101" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#14181f" font-weight="600">core</text>
             <text x="360" y="115" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#7a2c11">Simple · Workflow executor</text>
 
             <rect x="275" y="132" width="170" height="40" rx="6" fill="#faf1ea"/>
-            <text x="360" y="149" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="600">adapters</text>
+            <text x="360" y="149" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#14181f" font-weight="600">adapters</text>
             <text x="360" y="163" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#7a2c11">session · model · tool registry</text>
 
             <rect x="275" y="180" width="170" height="40" rx="6" fill="#faf1ea"/>
-            <text x="360" y="197" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="600">workflow</text>
+            <text x="360" y="197" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#14181f" font-weight="600">workflow</text>
             <text x="360" y="211" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#7a2c11">13 node executors</text>
 
             <rect x="275" y="228" width="170" height="40" rx="6" fill="#faf1ea"/>
-            <text x="360" y="245" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="600">tracing</text>
+            <text x="360" y="245" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#14181f" font-weight="600">tracing</text>
             <text x="360" y="259" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#7a2c11">MLflow spans</text>
 
             <!-- Left: Brain backend (library mode) -->
             <rect x="30" y="110" width="170" height="70" rx="8" fill="#ffffff" stroke="#e6e2da" stroke-width="1.5"/>
-            <text x="115" y="140" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Brain backend</text>
+            <text x="115" y="140" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Brain backend</text>
             <text x="115" y="158" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#6b7280">FastAPI · library import</text>
             <path d="M 200 145 L 252 145" stroke="#b3411a" stroke-width="1.5" fill="none" marker-end="url(#arr-ac)"/>
             <text x="226" y="136" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#b3411a" stroke="#ffffff" stroke-width="4" paint-order="stroke" font-weight="600">library mode</text>
 
             <!-- Right: Standalone runtime (server mode) -->
             <rect x="520" y="60" width="170" height="70" rx="8" fill="#ffffff" stroke="#e6e2da" stroke-width="1.5"/>
-            <text x="605" y="90" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Standalone runtime</text>
+            <text x="605" y="90" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Standalone runtime</text>
             <text x="605" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#6b7280">FastAPI server · CLI</text>
             <path d="M 462 95 L 512 95" stroke="#b3411a" stroke-width="1.5" fill="none" marker-end="url(#arr-ac)"/>
             <text x="487" y="84" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#b3411a" stroke="#ffffff" stroke-width="4" paint-order="stroke" font-weight="600">server mode</text>
 
             <!-- Bottom right: YAML configs -->
             <rect x="520" y="180" width="170" height="90" rx="8" fill="#f2ede2"/>
-            <text x="605" y="203" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="700">YAML configs</text>
+            <text x="605" y="203" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#14181f" font-weight="700">YAML configs</text>
             <text x="605" y="221" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#6b7280">runtime-config · models · tools</text>
             <text x="605" y="236" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#6b7280">agents/*.yaml (Pydantic 검증)</text>
             <text x="605" y="256" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#b3411a" font-weight="600">precompile 캐시 → 58ms load</text>
@@ -1029,36 +1020,36 @@
           <!-- 5 dots + labels -->
           <!-- 1. Discovery -->
           <circle cx="80" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
-          <text x="80" y="70" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Discovery</text>
+          <text x="80" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Discovery</text>
           <text x="80" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">UI infinite polling</text>
           <text x="80" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02</text>
 
           <!-- 2. Root Cause -->
           <circle cx="220" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
-          <text x="220" y="70" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Root Cause</text>
+          <text x="220" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Root Cause</text>
           <text x="220" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">num_spans mismatch</text>
           <text x="220" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">3–4h debug</text>
 
           <!-- 3. Issue -->
           <circle cx="360" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
-          <text x="360" y="70" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Issue Report</text>
+          <text x="360" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Issue Report</text>
           <text x="360" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">#20595</text>
           <text x="360" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02.05</text>
 
           <!-- 4. Merged (highlighted) -->
           <circle cx="500" cy="110" r="14" fill="#2f6f4f" stroke="#dce9d8" stroke-width="4"/>
-          <text x="500" y="65" text-anchor="middle" font-family="Inter" font-size="13" fill="#14181f" font-weight="700">Merged</text>
+          <text x="500" y="65" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="13" fill="#14181f" font-weight="700">Merged</text>
           <text x="500" y="82" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">PR #20596</text>
           <text x="500" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="700">2026.02.20</text>
 
           <!-- 5. Feature -->
           <circle cx="640" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
-          <text x="640" y="70" text-anchor="middle" font-family="Inter" font-size="12" fill="#14181f" font-weight="700">Feature Proposal</text>
+          <text x="640" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Feature Proposal</text>
           <text x="640" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">PR #21067</text>
           <text x="640" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02.23</text>
 
           <!-- Impact -->
-          <text x="360" y="185" text-anchor="middle" font-family="Fraunces" font-size="14" fill="#6b7280" font-style="italic">무한 폴링 발견 → 3–4시간 디버깅으로 root cause 특정 → 보고 → 수정 Merged → 기능 제안까지</text>
+          <text x="360" y="185" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="14" fill="#6b7280">무한 폴링 발견 → 3–4시간 디버깅으로 root cause 특정 → 보고 → 수정 Merged → 기능 제안까지</text>
         </svg>
       </div>
 
@@ -1129,15 +1120,15 @@
 
           <!-- Python bar (40 min) - 180px tall -->
           <rect x="180" y="20" width="140" height="180" fill="#b3411a" opacity="0.9" rx="4"/>
-          <text x="250" y="12" text-anchor="middle" font-family="Inter" font-size="24" fill="#14181f" font-weight="700">40<tspan font-size="14" fill="#6b7280" font-weight="500">min</tspan></text>
-          <text x="250" y="130" text-anchor="middle" font-family="Inter" font-size="13" fill="#fff" font-weight="600">Python</text>
+          <text x="250" y="12" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="24" fill="#14181f" font-weight="700">40<tspan font-size="14" fill="#6b7280" font-weight="500">min</tspan></text>
+          <text x="250" y="130" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="13" fill="#fff" font-weight="600">Python</text>
           <text x="250" y="148" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" opacity="0.8">Floyd + deps</text>
           <text x="250" y="222" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#6b7280">Before</text>
 
           <!-- Go bar (20 min) - 90px tall -->
           <rect x="450" y="110" width="140" height="90" fill="#1e3a5f" opacity="0.9" rx="4"/>
-          <text x="520" y="102" text-anchor="middle" font-family="Inter" font-size="24" fill="#14181f" font-weight="700">20<tspan font-size="14" fill="#6b7280" font-weight="500">min</tspan></text>
-          <text x="520" y="155" text-anchor="middle" font-family="Inter" font-size="13" fill="#fff" font-weight="600">Go</text>
+          <text x="520" y="102" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="24" fill="#14181f" font-weight="700">20<tspan font-size="14" fill="#6b7280" font-weight="500">min</tspan></text>
+          <text x="520" y="155" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="13" fill="#fff" font-weight="600">Go</text>
           <text x="520" y="173" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" opacity="0.85">single binary</text>
           <text x="520" y="222" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#6b7280">After</text>
 
@@ -1148,7 +1139,7 @@
               <path d="M0,0 L0,6 L7,3 z" fill="#1e3a5f"/>
             </marker>
           </defs>
-          <text x="385" y="92" text-anchor="middle" font-family="Inter" font-size="15" fill="#1e3a5f" font-weight="700">−50%</text>
+          <text x="385" y="92" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="15" fill="#1e3a5f" font-weight="700">−50%</text>
         </svg>
       </div>
 
@@ -1205,7 +1196,7 @@
         <svg viewBox="0 0 720 260" style="max-width: 720px; margin: 0 auto;">
           <!-- Query box -->
           <rect x="20" y="110" width="90" height="40" rx="6" fill="#f4ead0" stroke="#b8862c" stroke-width="1.5"/>
-          <text x="65" y="128" text-anchor="middle" font-family="Inter" font-size="12" fill="#7a5c1e" font-weight="700">Query</text>
+          <text x="65" y="128" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#7a5c1e" font-weight="700">Query</text>
           <text x="65" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#7a5c1e">설계 질문</text>
 
           <!-- Split arrows -->
@@ -1219,13 +1210,13 @@
 
           <!-- Dense retrieval -->
           <rect x="185" y="40" width="130" height="60" rx="6" fill="#fff" stroke="#b8862c" stroke-width="1.5"/>
-          <text x="250" y="60" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="700">Dense</text>
+          <text x="250" y="60" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#14181f" font-weight="700">Dense</text>
           <text x="250" y="76" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#6b7280">Qwen3-Embedding</text>
           <text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#6b7280">semantic</text>
 
           <!-- Sparse retrieval -->
           <rect x="185" y="180" width="130" height="60" rx="6" fill="#fff" stroke="#b8862c" stroke-width="1.5"/>
-          <text x="250" y="200" text-anchor="middle" font-family="Inter" font-size="11" fill="#14181f" font-weight="700">Sparse</text>
+          <text x="250" y="200" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#14181f" font-weight="700">Sparse</text>
           <text x="250" y="216" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#6b7280">BM25</text>
           <text x="250" y="230" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#6b7280">keyword</text>
 
@@ -1235,7 +1226,7 @@
 
           <!-- RRF -->
           <rect x="390" y="110" width="80" height="40" rx="6" fill="#b8862c"/>
-          <text x="430" y="128" text-anchor="middle" font-family="Inter" font-size="11" fill="#fff" font-weight="700">RRF</text>
+          <text x="430" y="128" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#fff" font-weight="700">RRF</text>
           <text x="430" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#fff">rank fusion</text>
 
           <!-- Arrow to reranker -->
@@ -1243,7 +1234,7 @@
 
           <!-- BGE Reranker -->
           <rect x="510" y="110" width="90" height="40" rx="6" fill="#7a5c1e"/>
-          <text x="555" y="128" text-anchor="middle" font-family="Inter" font-size="11" fill="#fff" font-weight="700">Reranker</text>
+          <text x="555" y="128" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#fff" font-weight="700">Reranker</text>
           <text x="555" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#fff">BGE · top-K</text>
 
           <!-- Arrow to LLM -->
@@ -1251,7 +1242,7 @@
 
           <!-- LLM output -->
           <rect x="640" y="110" width="70" height="40" rx="6" fill="#14181f"/>
-          <text x="675" y="128" text-anchor="middle" font-family="Inter" font-size="11" fill="#fff" font-weight="700">LLM</text>
+          <text x="675" y="128" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="11" fill="#fff" font-weight="700">LLM</text>
           <text x="675" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#fff">Qwen3-32B</text>
         </svg>
       </div>
