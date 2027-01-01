@@ -378,12 +378,12 @@
       <span class="yrs">Seoul, Korea</span>
     </div>
     <div class="role">AI Agent Platform Engineer · Forward Deployed Engineer</div>
-    <p class="summary">A backend engineer with four years of experience, building AI agent platforms in two very different environments — production vehicles (Tmap) and an air-gapped government cloud (NIA).<br/>I work across the whole stack: the builder itself, the agents on top of it, MCP servers, evaluation infrastructure, and developer tooling.</p>
+    <p class="summary">A backend engineer with four years of experience who has built AI agent platforms in two very different environments — production vehicles (Tmap) and an air-gapped government cloud (NIA).<br/>I work across the whole stack: the builder itself, the agents on top of it, MCP servers, evaluation infrastructure, and developer tooling.</p>
     <div class="contact">
       <div class="item"><span class="k">Email</span><span class="v">cyl0504@gmail.com</span></div>
       <div class="item"><span class="k">GitHub</span><a class="v" href="https://github.com/coldzero94">coldzero94</a></div>
       <div class="item"><span class="k">Blog</span><a class="v" href="https://velog.io/@coldzero">velog.io/@coldzero</a></div>
-      <div class="item"><span class="k">Portf.</span><a class="v" href="./en.html">Portfolio →</a></div>
+      <div class="item"><span class="k">Portf.</span><a class="v" href="https://coldzero94.github.io/en.html">Portfolio →</a></div>
     </div>
   </header>
 
@@ -395,7 +395,7 @@
         <h3>VESSL AI <span class="role">· Forward Deployed Engineer</span></h3>
         <span class="dates">2025.04 – Present</span>
       </header>
-      <p class="desc">An MLOps platform company. I own the FDE cycle end to end — requirements analysis → PoC design &amp; delivery → adoption &amp; operations. Running the NIA pan-government platform (since 25.04) and Tmap Agent Builder (since 25.11) in parallel.</p>
+      <p class="desc">An MLOps platform company. I own the FDE cycle end to end — requirements analysis → PoC design &amp; delivery → adoption &amp; operations. Main projects: the NIA pan-government platform (25.04–26.09) and Tmap Agent Builder (since 25.11).</p>
 
       <div class="project">
         <h4>Tmap Agent Builder (Brain) <span class="when">2025.11 –</span></h4>
@@ -406,17 +406,17 @@
           <li>Built <span class="mono">tmap-mcp</span> full stack — exposing Tmap internal systems as a safe interface for AI agents (MCP protocol · 14 tools · pg pool · dual logger, Node.js · Express · MCP SDK v1.19.0). Also built the Hyundai engine MCP and Tmap PoC MCP</li>
           <li><b>Evolved the evaluation system in three stages</b> — Smoke → TC Runner + LLM Judge (8 providers) → MLflow + 16 Graders (Databricks), 70K+ traces accumulated</li>
           <li><b>Automated the agent development lifecycle</b> — 5 Claude Skills CLIs (setup · test · eval · issue · profiling) + Netskope NPA auto-reauth (sshuttle + 1Password TOTP, ~30s)</li>
-          <li><b>STG production incident response + MLflow upstream contribution</b> — diagnosed silent trace loss from an MLflow async-export queue overflow and patched it with an env-var guard at runtime init. Root-caused an MLflow trace-polling infinite loop found while debugging Tmap and reported/fixed it upstream (<a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a>). Also diagnosed and patched an STG CPU 100% leak and output_schema-driven infinite token generation</li>
+          <li><b>STG production incident response + MLflow upstream contribution</b> — diagnosed silent trace loss from an MLflow async-export queue overflow and patched it with an env-var guard at runtime init. Root-caused an MLflow trace-polling infinite loop found while debugging Tmap and reported/fixed it upstream (<a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a>). Also diagnosed and patched an STG CPU 100% leak and output_schema-driven infinite token generation</li>
         </ul>
       </div>
 
       <div class="project">
-        <h4>NIA Pan-Government AI Agent Builder (Clova Studio GOV) <span class="when">2025.04 –</span></h4>
+        <h4>NIA Pan-Government AI Agent Builder (Clova Studio GOV) <span class="when">2025.04 – 2026.09</span></h4>
         <p class="tagline">A pan-government hyperscale AI platform led by the Ministry of the Interior and Safety · Naver Cloud consortium · air-gapped government network (Zarf + k3s + Milvus) · <a href="https://www.youtube.com/watch?v=zOyTWRW-2ZM">Press coverage (MBC 14F) ↗</a></p>
         <ul>
-          <li>Ported Floyd AI (Python/FastAPI) → Clova in Go — <b>148-endpoint parity · 196 E2E tests passing</b>, cut over in 2026.01</li>
-          <li>Air-gapped build <b>40min → 20min (−50%)</b> — Go single binary + Ent ORM + TypeSpec-first schema design (stack unified with the AI Gateway)</li>
-          <li>Built the AI Gateway (Pipeway) Go proxy — <b>3,000 RPS · avg 2ms P95 overhead · 99%+ success</b>. One OpenAI-compatible interface over multiple LLM providers + per-tenant API keys · rate limits · token metering + SSE streaming + Zarf air-gap packaging</li>
+          <li>Contributed to moving Floyd AI (Python/FastAPI) to Clova in Go — merged per-collection RAG searches into <b>a single request</b>, reranked across all collections</li>
+          <li>AI Gateway (Pipeway) — built per-API-key <b>usage metering</b> and fixed <b>runaway generation</b> reproduced on 4 of 5 models</li>
+          <li>Air-gapped delivery — released services as <b>Zarf packages</b> to k3s on the government network</li>
           <li>OOP <b>4-layer architecture (Controller→Service→Repository→Domain) · interfaces · singletons</b>, structured errors via <span class="mono">derror</span>, and Casdoor SAML SSO in production</li>
         </ul>
       </div>
@@ -473,7 +473,7 @@
   <section class="activities">
     <h2>Awards & Open Source</h2>
     <ul class="activity-list">
-      <li><span class="when">2026.02</span> <span><b>MLflow upstream open-source contribution</b> — <a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a></span></li>
+      <li><span class="when">2026.02</span> <span><b>MLflow upstream open-source contribution</b> — <a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a></span></li>
       <li><span class="when">2025.06.28</span> <span><b>National Lip-Coding Championship with GitHub Copilot · 3rd Place</b> — <a href="https://lipcoding.kr/">lipcoding.kr</a></span></li>
     </ul>
   </section>

@@ -702,6 +702,13 @@
     .stack { break-inside: avoid; }
     footer.colophon { padding: 16mm 0; }
   }
+  @media print {
+    section, footer.colophon { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .section-head, .project .p-head, footer.colophon { break-inside: avoid; }
+    .project .p-anchor { display: table; break-after: avoid; }
+    .project .p-tagline { break-inside: avoid; break-after: avoid; }
+  .project .p-tagline + p { break-after: avoid; }
+  }
 </style>
 </head>
 <body>
@@ -715,7 +722,7 @@
     <div class="eyebrow">Portfolio · 2026</div>
     <h1>I build the places where<br/>AI agents <em>actually work</em>.</h1>
     <p class="lede">
-      The <em>builder</em> that makes agents, <em>MCP servers</em> that connect tools safely, the <em>evaluation infra</em> that measures quality, and the <em>developer tools</em> the team uses every day — I build all of it across two production environments: Tmap's in-car infotainment and Korea's pan-government AI platform (NIA).
+      The <em>builder</em> that makes agents, <em>MCP servers</em> that connect tools safely, the <em>evaluation infra</em> that measures quality, and the <em>developer tools</em> the team uses every day — I have built all of it across two production environments: Tmap's in-car infotainment and Korea's pan-government AI platform (NIA).
     </p>
     <div class="meta">
       <span>Chanyoung Lee · Coby</span>
@@ -726,7 +733,7 @@
       <span class="sep">·</span>
       <a href="https://github.com/coldzero94">github.com/coldzero94</a>
       <span class="sep">·</span>
-      <a href="./resume-en.html">Resume</a>
+      <a href="https://coldzero94.github.io/resume-en.html">Resume</a>
     </div>
   </div>
 </header>
@@ -760,7 +767,7 @@
         <div class="label">Agent Load<br/>(was 17.2s)</div>
       </div>
       <div class="stat">
-        <div class="num">3</div>
+        <div class="num">2</div>
         <div class="label">MLflow Upstream<br/>Contributions</div>
       </div>
     </div>
@@ -776,7 +783,7 @@
     </div>
     <div class="about-body">
       <p>
-        I work as a Forward Deployed Engineer at <strong>VESSL AI</strong>, an MLOps platform company, owning the cycle from requirements analysis → PoC design &amp; delivery → adoption &amp; operations. Right now I run the NIA pan-government platform (since 2025.04) and Tmap Agent Builder (since 2025.11) side by side.
+        I work as a Forward Deployed Engineer at <strong>VESSL AI</strong>, an MLOps platform company, owning the cycle from requirements analysis → PoC design &amp; delivery → adoption &amp; operations. My main projects have been the NIA pan-government platform (2025.04–2026.09) and Tmap Agent Builder (since 2025.11).
       </p>
       <p>
         I'm not someone who <em>uses</em> a builder — I <strong>build the builder itself, then the agents, MCP servers, evaluation infra and developer tools on top of it</strong>. Python, Go and TypeScript, all in production.
@@ -1009,47 +1016,41 @@
         <h3>MLflow <em>upstream</em> contribution</h3>
         <span class="p-date">2026.02</span>
       </div>
-      <p class="p-tagline">An upstream bug found while diagnosing an internal STG incident — followed through with a report, a fix, and a feature proposal.</p>
+      <p class="p-tagline">An upstream bug found while diagnosing an internal STG incident — followed through with a report and a merged fix.</p>
 
       <!-- ─── VIZ: Incident timeline ─── -->
       <div class="viz">
-        <div class="viz-label">Discovery → Root Cause → Issue → Merged → Feature Proposal</div>
+        <div class="viz-label">Discovery → Root Cause → Issue → Merged</div>
         <svg viewBox="0 0 720 200" style="max-width: 720px; margin: 0 auto;">
           <!-- Timeline base line -->
           <line x1="60" y1="110" x2="660" y2="110" stroke="#e6e2da" stroke-width="2"/>
-          <!-- 5 dots + labels -->
+          <!-- 4 dots + labels -->
           <!-- 1. Discovery -->
-          <circle cx="80" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
-          <text x="80" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Discovery</text>
-          <text x="80" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">UI infinite polling</text>
-          <text x="80" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02</text>
+          <circle cx="90" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
+          <text x="90" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Discovery</text>
+          <text x="90" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">UI infinite polling</text>
+          <text x="90" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02</text>
 
           <!-- 2. Root Cause -->
-          <circle cx="220" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
-          <text x="220" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Root Cause</text>
-          <text x="220" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">num_spans mismatch</text>
-          <text x="220" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">3–4h debug</text>
+          <circle cx="270" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
+          <text x="270" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Root Cause</text>
+          <text x="270" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">num_spans mismatch</text>
+          <text x="270" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">3–4h debug</text>
 
           <!-- 3. Issue -->
-          <circle cx="360" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
-          <text x="360" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Issue Report</text>
-          <text x="360" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">#20595</text>
-          <text x="360" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02.05</text>
+          <circle cx="450" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
+          <text x="450" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Issue Report</text>
+          <text x="450" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">#20595</text>
+          <text x="450" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02.05</text>
 
           <!-- 4. Merged (highlighted) -->
-          <circle cx="500" cy="110" r="14" fill="#2f6f4f" stroke="#dce9d8" stroke-width="4"/>
-          <text x="500" y="65" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="13" fill="#14181f" font-weight="700">Merged</text>
-          <text x="500" y="82" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">PR #20596</text>
-          <text x="500" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="700">2026.02.20</text>
-
-          <!-- 5. Feature -->
-          <circle cx="640" cy="110" r="9" fill="#2f6f4f" stroke="#fff" stroke-width="3"/>
-          <text x="640" y="70" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="12" fill="#14181f" font-weight="700">Feature Proposal</text>
-          <text x="640" y="87" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">PR #21067</text>
-          <text x="640" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="600">2026.02.23</text>
+          <circle cx="630" cy="110" r="14" fill="#2f6f4f" stroke="#dce9d8" stroke-width="4"/>
+          <text x="630" y="65" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="13" fill="#14181f" font-weight="700">Merged</text>
+          <text x="630" y="82" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#6b7280">PR #20596</text>
+          <text x="630" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2f6f4f" font-weight="700">2026.02.20</text>
 
           <!-- Impact -->
-          <text x="360" y="185" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="14" fill="#6b7280">Found the infinite polling → 3–4h debugging to the root cause → report → fix merged → feature proposal</text>
+          <text x="360" y="185" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="14" fill="#6b7280">Found the infinite polling → 3–4h debugging to the root cause → report → fix merged</text>
         </svg>
       </div>
 
@@ -1070,10 +1071,6 @@
             <span class="pr-tag">PR #20596 · Merged</span>
             <span><b>Fix</b> 60-attempt polling cap + counter reset on trace navigation — merged 2026-02-20</span>
           </a>
-          <a href="https://github.com/mlflow/mlflow/pull/21067">
-            <span class="pr-tag">PR #21067</span>
-            <span><b>Feature</b> add a <span class="code">spans_complete</span> flag to the GetTrace response — backend-authoritative polling termination</span>
-          </a>
         </div>
 
         <div class="callout">
@@ -1088,73 +1085,23 @@
       <div class="p-anchor">03 · VESSL AI · Naver Cloud Consortium</div>
       <div class="p-head">
         <h3>NIA <em>Pan-Government</em> AI Agent Builder</h3>
-        <span class="p-date">2025.04 – Present</span>
+        <span class="p-date">2025.04 – 2026.09</span>
       </div>
       <p class="p-tagline">A pan-government hyperscale AI platform led by the Ministry of the Interior and Safety. Air-gapped government network (Zarf + k3s + Milvus).</p>
       <p style="margin-top:10px; font-size:14.5px;"><a href="https://www.youtube.com/watch?v=zOyTWRW-2ZM">Press coverage · MBC 14F — watch "The Pan-Government AI Platform" ↗</a></p>
 
-      <div class="p-metrics">
-        <div class="m"><div class="n">148</div><div class="l">Endpoint parity<br/>Python → Go</div></div>
-        <div class="m"><div class="n">196</div><div class="l">E2E tests<br/>all passing</div></div>
-        <div class="m"><div class="n">−50%</div><div class="l">Airgap build<br/>time</div></div>
-        <div class="m"><div class="n">3,000</div><div class="l">RPS · P95 2ms<br/>AI Gateway</div></div>
-      </div>
-
-      <!-- ─── VIZ: Python vs Go build time ─── -->
-      <div class="viz">
-        <div class="viz-label">On-prem airgap build time — Python (Floyd) vs Go (Clova)</div>
-        <svg viewBox="0 -22 720 282" style="max-width: 720px; margin: 0 auto;">
-          <!-- Y axis line -->
-          <line x1="90" y1="20" x2="90" y2="200" stroke="#e6e2da" stroke-width="1"/>
-          <line x1="90" y1="200" x2="680" y2="200" stroke="#e6e2da" stroke-width="1"/>
-
-          <!-- Grid lines -->
-          <line x1="90" y1="60" x2="680" y2="60" stroke="#f2ede2" stroke-width="1" stroke-dasharray="3,3"/>
-          <line x1="90" y1="130" x2="680" y2="130" stroke="#f2ede2" stroke-width="1" stroke-dasharray="3,3"/>
-
-          <!-- Y axis labels -->
-          <text x="80" y="24" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#94a3b8">40m</text>
-          <text x="80" y="64" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#94a3b8">30m</text>
-          <text x="80" y="134" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#94a3b8">10m</text>
-          <text x="80" y="204" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#94a3b8">0</text>
-
-          <!-- Python bar (40 min) - 180px tall -->
-          <rect x="180" y="20" width="140" height="180" fill="#b3411a" opacity="0.9" rx="4"/>
-          <text x="250" y="12" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="24" fill="#14181f" font-weight="700">40<tspan font-size="14" fill="#6b7280" font-weight="500">min</tspan></text>
-          <text x="250" y="130" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="13" fill="#fff" font-weight="600">Python</text>
-          <text x="250" y="148" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" opacity="0.8">Floyd + deps</text>
-          <text x="250" y="222" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#6b7280">Before</text>
-
-          <!-- Go bar (20 min) - 90px tall -->
-          <rect x="450" y="110" width="140" height="90" fill="#1e3a5f" opacity="0.9" rx="4"/>
-          <text x="520" y="102" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="24" fill="#14181f" font-weight="700">20<tspan font-size="14" fill="#6b7280" font-weight="500">min</tspan></text>
-          <text x="520" y="155" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="13" fill="#fff" font-weight="600">Go</text>
-          <text x="520" y="173" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" opacity="0.85">single binary</text>
-          <text x="520" y="222" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#6b7280">After</text>
-
-          <!-- Arrow with -50% -->
-          <path d="M 335 100 L 435 100" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow-nia)" stroke-dasharray="4,4"/>
-          <defs>
-            <marker id="arrow-nia" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
-              <path d="M0,0 L0,6 L7,3 z" fill="#1e3a5f"/>
-            </marker>
-          </defs>
-          <text x="385" y="92" text-anchor="middle" font-family="Pretendard Variable, Pretendard, sans-serif" font-size="15" fill="#1e3a5f" font-weight="700">−50%</text>
-        </svg>
-      </div>
-
       <div class="p-body">
-        <h4>Migration — Floyd AI (Python) → Clova (Go)</h4>
-        <p>Ported 148 endpoints at <b>100% parity</b> with all 196 E2E tests passing — cut over in 2026.01.</p>
-
-        <h4>Why Go?</h4>
-        <ul>
-          <li><b>Eliminated the air-gapped build bottleneck</b> — dependency resolution + container build went 40min → 20min (−50%). Go single binary + Ent ORM type-safe codegen + TypeSpec-first schema design halved the government-network deploy cycle</li>
-          <li><b>Natural fit with the new AI Gateway</b> — the gateway is a high-performance Go proxy, so the backend stayed in the same language</li>
-        </ul>
+        <h4>Migration to Go</h4>
+        <p>Contributed to moving the Python backend (Floyd AI) to Go. Merged per-collection RAG searches into <b>a single request</b>, so results are reranked across all collections.</p>
 
         <h4>AI Gateway (Pipeway)</h4>
-        <p>A Go proxy that unifies multiple LLM providers (OpenAI / Anthropic / self-hosted vLLM) behind <b>one OpenAI-compatible interface</b>. <b>3,000 RPS · avg 2ms P95 gateway overhead · 99%+ success</b>. Per-tenant API keys (AES) · TPM rate limits · token metering + billing · SSE streaming · Zarf air-gap packaging.</p>
+        <ul>
+          <li><b>Usage metering</b> — built per-API-key usage aggregation</li>
+          <li><b>Fixed runaway generation</b> — reordered JSON keys triggered endless output on 4 of 5 models; the gateway now forwards the original request unchanged</li>
+        </ul>
+
+        <h4>Air-gapped delivery</h4>
+        <p>Released services as Zarf packages to k3s clusters on the government network, which has no internet access.</p>
 
         <div class="stack">
           <span class="chip hi">Go 1.25</span>
@@ -1397,7 +1344,7 @@
       <a href="mailto:cyl0504@gmail.com">cyl0504@gmail.com</a>
       <a href="https://github.com/coldzero94">github.com/coldzero94</a>
       <a href="https://velog.io/@coldzero">velog.io/@coldzero</a>
-      <a href="./resume-en.html">Resume →</a>
+      <a href="https://coldzero94.github.io/resume-en.html">Resume →</a>
     </div>
     <div class="sig">Chanyoung Lee · Coby · Portfolio · 2026</div>
   </div>

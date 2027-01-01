@@ -378,12 +378,12 @@
       <span class="yrs">Seoul, Korea</span>
     </div>
     <div class="role">AI Agent Platform Engineer · Forward Deployed Engineer</div>
-    <p class="summary">양산 차량(Tmap)과 범정부 폐쇄망(NIA), 서로 다른 두 환경에서 AI Agent 빌더를 만들고 있는 4년차 엔지니어입니다.<br/>빌더 자체부터 그 위의 agent · MCP 서버 · 평가 인프라 · 개발자 도구까지 함께 다룹니다.</p>
+    <p class="summary">양산 차량(Tmap)과 범정부 폐쇄망(NIA), 서로 다른 두 환경에서 AI Agent 빌더를 만들어 온 4년차 엔지니어입니다.<br/>빌더 자체부터 그 위의 agent · MCP 서버 · 평가 인프라 · 개발자 도구까지 함께 다룹니다.</p>
     <div class="contact">
       <div class="item"><span class="k">Email</span><span class="v">cyl0504@gmail.com</span></div>
       <div class="item"><span class="k">GitHub</span><a class="v" href="https://github.com/coldzero94">coldzero94</a></div>
       <div class="item"><span class="k">Blog</span><a class="v" href="https://velog.io/@coldzero">velog.io/@coldzero</a></div>
-      <div class="item"><span class="k">Portf.</span><a class="v" href="./">Portfolio →</a></div>
+      <div class="item"><span class="k">Portf.</span><a class="v" href="https://coldzero94.github.io/">Portfolio →</a></div>
     </div>
   </header>
 
@@ -395,7 +395,7 @@
         <h3>베슬에이아이 (VESSL AI) <span class="role">· Forward Deployed Engineer</span></h3>
         <span class="dates">2025.04 – 재직</span>
       </header>
-      <p class="desc">MLOps 플랫폼 회사. 고객 요구사항 분석 → PoC 설계·수행 → 도입·운영까지 FDE 사이클 담당. NIA 범정부 플랫폼(25.04~)과 Tmap Agent Builder(25.11~)를 병행.</p>
+      <p class="desc">MLOps 플랫폼 회사. 고객 요구사항 분석 → PoC 설계·수행 → 도입·운영까지 FDE 사이클 담당. NIA 범정부 플랫폼(25.04~26.09)과 Tmap Agent Builder(25.11~)를 담당.</p>
 
       <div class="project">
         <h4>Tmap Agent Builder (Brain) <span class="when">2025.11 –</span></h4>
@@ -406,17 +406,17 @@
           <li><span class="mono">tmap-mcp</span> 풀스택 구축 — Tmap 내부 시스템을 AI 에이전트가 안전하게 호출할 인터페이스로 노출 (MCP protocol · 14 tools · pg pool · dual logger, Node.js · Express · MCP SDK v1.19.0). 현대 엔진 MCP · Tmap PoC MCP도 제작</li>
           <li><b>평가 시스템 3단계로 개선</b> — Smoke → TC Runner + LLM Judge (8 provider) → MLflow + 16 Grader (Databricks), 누적 70K+ trace</li>
           <li><b>에이전트 개발 라이프사이클 자동화</b> — Claude Skills 5종 CLI (셋업 · 테스트 · 평가 · 이슈 · 프로파일링) + Netskope NPA 자동 reauth (sshuttle + 1Password TOTP, ~30초)</li>
-          <li><b>STG production incident 대응 + MLflow upstream 기여</b> — MLflow async export 큐 오버플로우로 trace가 조용히 사라지는 사건을 진단, runtime 초기화 시점의 환경변수 가드로 패치. Tmap 디버깅 중 발견한 MLflow trace 폴링 무한루프도 root cause 특정 후 upstream에 보고·수정 (<a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a>). STG CPU 100% leak · output_schema로 인한 LLM 무한 토큰 생성도 진단·패치</li>
+          <li><b>STG production incident 대응 + MLflow upstream 기여</b> — MLflow async export 큐 오버플로우로 trace가 조용히 사라지는 사건을 진단, runtime 초기화 시점의 환경변수 가드로 패치. Tmap 디버깅 중 발견한 MLflow trace 폴링 무한루프도 root cause 특정 후 upstream에 보고·수정 (<a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a>). STG CPU 100% leak · output_schema로 인한 LLM 무한 토큰 생성도 진단·패치</li>
         </ul>
       </div>
 
       <div class="project">
-        <h4>NIA 범정부 AI Agent 빌더 (Clova Studio GOV) <span class="when">2025.04 –</span></h4>
+        <h4>NIA 범정부 AI Agent 빌더 (Clova Studio GOV) <span class="when">2025.04 – 2026.09</span></h4>
         <p class="tagline">행정안전부 주관 초거대 AI 플랫폼 · 네이버 클라우드 컨소시엄 · 정부망 airgap (Zarf + k3s + Milvus) · <a href="https://www.youtube.com/watch?v=zOyTWRW-2ZM">언론 보도(MBC 14F) ↗</a></p>
         <ul>
-          <li>Floyd AI (Python/FastAPI) → Clova Go 포팅 — <b>148 endpoint parity · 196 E2E 통과</b>, 2026.01 cut-over</li>
-          <li>폐쇄망 빌드 <b>40분 → 20분 (50%↓)</b> — Go 단일 바이너리 + Ent ORM + TypeSpec-first 스키마 설계 (AI Gateway와 스택 통일)</li>
-          <li>AI Gateway (Pipeway) Go 프록시 개발 — <b>3,000 RPS · P95 오버헤드 평균 2ms · 성공률 99%+</b>. 다중 LLM provider 단일 OpenAI 호환 인터페이스 + 테넌트 API Key · Rate Limit · 토큰 과금 + SSE 스트리밍 + Zarf 폐쇄망 패키지</li>
+          <li>Floyd AI (Python/FastAPI) → Clova Go 이전에 참여 — 컬렉션마다 나눠 보내던 RAG 검색을 <b>요청 1회로 통합</b>해 전체 기준으로 재정렬</li>
+          <li>AI Gateway (Pipeway) — API 키별 <b>사용량 집계</b> 개발, 모델 5개 중 4개에서 재현되던 <b>무한 생성 오류</b> 해결</li>
+          <li>폐쇄망 배포 — 정부망 k3s 환경에 <b>Zarf 패키지</b>로 서비스 릴리스</li>
           <li>OOP <b>4계층(Controller→Service→Repository→Domain) · Interface · Singleton 패턴</b>, <span class="mono">derror</span> 구조화 에러 처리, Casdoor SAML SSO 운영</li>
         </ul>
       </div>
@@ -473,7 +473,7 @@
   <section class="activities">
     <h2>Awards & Open Source</h2>
     <ul class="activity-list">
-      <li><span class="when">2026.02</span> <span><b>MLflow upstream opensource 기여</b> — <a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a> · <a href="https://github.com/mlflow/mlflow/pull/21067">PR #21067</a></span></li>
+      <li><span class="when">2026.02</span> <span><b>MLflow upstream opensource 기여</b> — <a href="https://github.com/mlflow/mlflow/issues/20595">Issue #20595</a> · <a href="https://github.com/mlflow/mlflow/pull/20596">PR #20596 Merged</a></span></li>
       <li><span class="when">2025.06.28</span> <span><b>천하제일 입코딩 대회 with GitHub Copilot · 3rd Place</b> — <a href="https://lipcoding.kr/">lipcoding.kr</a></span></li>
     </ul>
   </section>
